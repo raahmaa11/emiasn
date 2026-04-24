@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>EMIASN – Entreprise Multinationale en Intelligence Artificielle du Sénégal</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link rel="stylesheet" href="style.css"/>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
   <script>
     tailwind.config = {
       theme: {
@@ -31,10 +34,13 @@
     }
   </script>
 </head>
+
 <body class="bg-dark text-white font-grotesk overflow-x-hidden">
 
   <!-- CURSOR -->
-  <div id="cursor" class="fixed w-4 h-4 rounded-full border-2 border-primary pointer-events-none z-[9999] transition-transform duration-100 mix-blend-difference"></div>
+  <div id="cursor"
+    class="fixed w-4 h-4 rounded-full border-2 border-primary pointer-events-none z-[9999] transition-transform duration-100 mix-blend-difference">
+  </div>
   <div id="cursor-dot" class="fixed w-1.5 h-1.5 rounded-full bg-primary pointer-events-none z-[9999]"></div>
 
   <!-- PARTICLES -->
@@ -44,25 +50,38 @@
   <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
       <a href="#home" class="flex items-center gap-3 group" onclick="showPage('home')">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-blue-500 flex items-center justify-center font-syne font-bold text-dark text-lg">E</div>
-        <span class="font-syne font-bold text-xl tracking-tight">EMI<span class="text-primary">ASN</span></span>
+        <div
+          class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-blue-500 flex items-center justify-center font-syne font-bold text-dark text-lg">
+          E</div>
+        <span class="font-syne font-bold text-xl tracking-tight">Rahma<span class="text-primary">DIALLO</span></span>
       </a>
 
       <!-- Desktop Nav -->
       <div class="hidden lg:flex items-center gap-1">
-        <button onclick="showPage('home')" class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Accueil</button>
-        <button onclick="showPage('about')" class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">À Propos</button>
-        <button onclick="showPage('services')" class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Services</button>
-        <button onclick="showPage('solutions')" class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Solutions</button>
-        <button onclick="showPage('team')" class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Équipe</button>
-        <button onclick="showPage('projects')" class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Projets</button>
-        <button onclick="showPage('careers')" class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Carrières</button>
-        <button onclick="showPage('blog')" class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Blog</button>
-        <button onclick="showPage('contact')" class="ml-2 px-5 py-2 bg-primary text-dark text-sm font-semibold rounded-lg hover:bg-cyan-300 transition-all hover:scale-105">Contact</button>
+        <button onclick="showPage('home')"
+          class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Accueil</button>
+        <button onclick="showPage('about')"
+          class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">À
+          Propos</button>
+        <button onclick="showPage('services')"
+          class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Services</button>
+        <button onclick="showPage('solutions')"
+          class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Solutions</button>
+        <button onclick="showPage('team')"
+          class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Équipe</button>
+        <button onclick="showPage('projects')"
+          class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Projets</button>
+        <button onclick="showPage('careers')"
+          class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Carrières</button>
+        <button onclick="showPage('blog')"
+          class="nav-link px-4 py-2 text-sm font-medium text-muted hover:text-white transition-colors rounded-lg hover:bg-white/5">Blog</button>
+        <button onclick="showPage('contact')"
+          class="ml-2 px-5 py-2 bg-primary text-dark text-sm font-semibold rounded-lg hover:bg-cyan-300 transition-all hover:scale-105">Contact</button>
       </div>
 
       <!-- Mobile Menu Button -->
-      <button id="menu-toggle" class="lg:hidden w-10 h-10 flex flex-col gap-1.5 items-center justify-center" onclick="toggleMobileMenu()">
+      <button id="menu-toggle" class="lg:hidden w-10 h-10 flex flex-col gap-1.5 items-center justify-center"
+        onclick="toggleMobileMenu()">
         <span class="w-6 h-0.5 bg-white transition-all duration-300" id="bar1"></span>
         <span class="w-6 h-0.5 bg-white transition-all duration-300" id="bar2"></span>
         <span class="w-4 h-0.5 bg-white transition-all duration-300" id="bar3"></span>
@@ -72,15 +91,25 @@
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="lg:hidden hidden bg-card/95 backdrop-blur-xl border-t border-border px-6 py-4">
       <div class="flex flex-col gap-2">
-        <button onclick="showPage('home'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Accueil</button>
-        <button onclick="showPage('about'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">À Propos</button>
-        <button onclick="showPage('services'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Services</button>
-        <button onclick="showPage('solutions'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Solutions</button>
-        <button onclick="showPage('team'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Équipe</button>
-        <button onclick="showPage('projects'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Projets</button>
-        <button onclick="showPage('careers'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Carrières</button>
-        <button onclick="showPage('blog'); toggleMobileMenu()" class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Blog</button>
-        <button onclick="showPage('contact'); toggleMobileMenu()" class="mt-2 px-5 py-3 bg-primary text-dark text-sm font-semibold rounded-lg">Contact</button>
+        <button onclick="showPage('home'); toggleMobileMenu()"
+          class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Accueil</button>
+        <button onclick="showPage('about'); toggleMobileMenu()"
+          class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">À
+          Propos</button>
+        <button onclick="showPage('services'); toggleMobileMenu()"
+          class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Services</button>
+        <button onclick="showPage('solutions'); toggleMobileMenu()"
+          class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Solutions</button>
+        <button onclick="showPage('team'); toggleMobileMenu()"
+          class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Équipe</button>
+        <button onclick="showPage('projects'); toggleMobileMenu()"
+          class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Projets</button>
+        <button onclick="showPage('careers'); toggleMobileMenu()"
+          class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Carrières</button>
+        <button onclick="showPage('blog'); toggleMobileMenu()"
+          class="text-left px-4 py-3 text-sm text-muted hover:text-white hover:bg-white/5 rounded-lg transition-colors">Blog</button>
+        <button onclick="showPage('contact'); toggleMobileMenu()"
+          class="mt-2 px-5 py-3 bg-primary text-dark text-sm font-semibold rounded-lg">Contact</button>
       </div>
     </div>
   </nav>
@@ -96,30 +125,40 @@
         <!-- Grid Background -->
         <div class="absolute inset-0 grid-bg opacity-20"></div>
         <!-- Glow -->
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
-        <div class="absolute top-1/3 right-1/4 w-[300px] h-[300px] bg-blue-500/10 rounded-full blur-[80px] pointer-events-none"></div>
+        <div
+          class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] pointer-events-none">
+        </div>
+        <div
+          class="absolute top-1/3 right-1/4 w-[300px] h-[300px] bg-blue-500/10 rounded-full blur-[80px] pointer-events-none">
+        </div>
 
         <div class="relative z-10 max-w-6xl mx-auto px-6 text-center">
-          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/5 text-primary text-sm font-mono mb-8 animate-fade-in">
+          <div
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/5 text-primary text-sm font-mono mb-8 animate-fade-in">
             <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
             Intelligence Artificielle · Dakar, Sénégal · Global
           </div>
 
           <h1 class="font-syne text-5xl md:text-7xl lg:text-8xl font-black mb-6 leading-[0.95] animate-slide-up">
-            L'IA au service<br/>
-            <span class="text-gradient">de l'Afrique</span><br/>
+            L'IA au service<br />
+            <span class="text-gradient">de l'Afrique</span><br />
             et du Monde
           </h1>
 
-          <p class="text-muted text-lg md:text-xl max-w-2xl mx-auto mb-10 animate-slide-up-delay font-light leading-relaxed">
-            EMIASN développe des solutions d'intelligence artificielle de pointe pour les grandes entreprises sénégalaises et internationales. Machine Learning, Deep Learning, Data Science — nous transformons vos données en décisions.
+          <p
+            class="text-muted text-lg md:text-xl max-w-2xl mx-auto mb-10 animate-slide-up-delay font-light leading-relaxed">
+            EMIASN développe des solutions d'intelligence artificielle de pointe pour les grandes entreprises
+            sénégalaises et internationales. Machine Learning, Deep Learning, Data Science — nous transformons vos
+            données en décisions.
           </p>
 
           <div class="flex flex-col sm:flex-row gap-4 justify-center animate-slide-up-delay-2">
-            <button onclick="showPage('solutions')" class="px-8 py-4 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all hover:scale-105 hover:shadow-[0_0_30px_rgba(0,229,255,0.4)] text-sm">
+            <button onclick="showPage('solutions')"
+              class="px-8 py-4 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all hover:scale-105 hover:shadow-[0_0_30px_rgba(0,229,255,0.4)] text-sm">
               Découvrir nos Solutions <i class="fas fa-arrow-right ml-2"></i>
             </button>
-            <button onclick="showPage('contact')" class="px-8 py-4 border border-border text-white font-semibold rounded-xl hover:border-primary/50 hover:bg-white/5 transition-all text-sm">
+            <button onclick="showPage('contact')"
+              class="px-8 py-4 border border-border text-white font-semibold rounded-xl hover:border-primary/50 hover:bg-white/5 transition-all text-sm">
               Nous Contacter
             </button>
           </div>
@@ -146,7 +185,8 @@
         </div>
 
         <!-- Scroll Indicator -->
-        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-muted text-xs animate-bounce">
+        <div
+          class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-muted text-xs animate-bounce">
           <span>Défiler</span>
           <i class="fas fa-chevron-down"></i>
         </div>
@@ -217,41 +257,55 @@
         <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-16 gap-4">
           <div>
             <p class="text-primary font-mono text-sm mb-3">// Nos Expertises</p>
-            <h2 class="font-syne text-4xl md:text-5xl font-black">Ce que nous<br/>faisons mieux</h2>
+            <h2 class="font-syne text-4xl md:text-5xl font-black">Ce que nous<br />faisons mieux</h2>
           </div>
-          <button onclick="showPage('services')" class="text-muted hover:text-primary transition-colors text-sm flex items-center gap-2">Voir tous les services <i class="fas fa-arrow-right"></i></button>
+          <button onclick="showPage('services')"
+            class="text-muted hover:text-primary transition-colors text-sm flex items-center gap-2">Voir tous les
+            services <i class="fas fa-arrow-right"></i></button>
         </div>
 
         <div class="grid md:grid-cols-3 gap-6">
-          <div class="service-card group p-8 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
+          <div
+            class="service-card group p-8 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
+            <div
+              class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
               <i class="fas fa-brain text-primary text-2xl"></i>
             </div>
             <h3 class="font-syne font-bold text-xl mb-3">Machine Learning</h3>
-            <p class="text-muted text-sm leading-relaxed">Développement d'algorithmes prédictifs et analytiques adaptés aux problématiques métiers de vos grands comptes.</p>
-            <div class="mt-6 flex items-center gap-2 text-primary text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+            <p class="text-muted text-sm leading-relaxed">Développement d'algorithmes prédictifs et analytiques adaptés
+              aux problématiques métiers de vos grands comptes.</p>
+            <div
+              class="mt-6 flex items-center gap-2 text-primary text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
               En savoir plus <i class="fas fa-arrow-right text-xs"></i>
             </div>
           </div>
 
-          <div class="service-card group p-8 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
+          <div
+            class="service-card group p-8 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
+            <div
+              class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
               <i class="fas fa-network-wired text-primary text-2xl"></i>
             </div>
             <h3 class="font-syne font-bold text-xl mb-3">Deep Learning</h3>
-            <p class="text-muted text-sm leading-relaxed">Réseaux de neurones profonds avec TensorFlow et Keras pour la vision par ordinateur, NLP et analyse avancée.</p>
-            <div class="mt-6 flex items-center gap-2 text-primary text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+            <p class="text-muted text-sm leading-relaxed">Réseaux de neurones profonds avec TensorFlow et Keras pour la
+              vision par ordinateur, NLP et analyse avancée.</p>
+            <div
+              class="mt-6 flex items-center gap-2 text-primary text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
               En savoir plus <i class="fas fa-arrow-right text-xs"></i>
             </div>
           </div>
 
-          <div class="service-card group p-8 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
-            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
+          <div
+            class="service-card group p-8 rounded-2xl border border-border bg-card hover:border-primary/50 transition-all duration-300 hover:-translate-y-1">
+            <div
+              class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
               <i class="fas fa-chart-line text-primary text-2xl"></i>
             </div>
             <h3 class="font-syne font-bold text-xl mb-3">Data Science</h3>
-            <p class="text-muted text-sm leading-relaxed">Analyse de données massives, visualisation et extraction d'insights stratégiques avec NumPy, Pandas et Matplotlib.</p>
-            <div class="mt-6 flex items-center gap-2 text-primary text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
+            <p class="text-muted text-sm leading-relaxed">Analyse de données massives, visualisation et extraction
+              d'insights stratégiques avec NumPy, Pandas et Matplotlib.</p>
+            <div
+              class="mt-6 flex items-center gap-2 text-primary text-sm font-medium opacity-0 group-hover:opacity-100 transition-opacity">
               En savoir plus <i class="fas fa-arrow-right text-xs"></i>
             </div>
           </div>
@@ -264,28 +318,37 @@
           <div class="grid md:grid-cols-2 gap-16 items-center">
             <div>
               <p class="text-primary font-mono text-sm mb-3">// Pourquoi EMIASN</p>
-              <h2 class="font-syne text-4xl md:text-5xl font-black mb-6">Pionniers de l'IA <br/>en Afrique de l'Ouest</h2>
-              <p class="text-muted leading-relaxed mb-8">Nous combinons l'expertise technique internationale avec une compréhension profonde des réalités africaines pour livrer des solutions IA performantes, éthiques et adaptées.</p>
+              <h2 class="font-syne text-4xl md:text-5xl font-black mb-6">Pionniers de l'IA <br />en Afrique de l'Ouest
+              </h2>
+              <p class="text-muted leading-relaxed mb-8">Nous combinons l'expertise technique internationale avec une
+                compréhension profonde des réalités africaines pour livrer des solutions IA performantes, éthiques et
+                adaptées.</p>
               <div class="space-y-4">
                 <div class="flex items-start gap-4">
-                  <div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center mt-1 shrink-0"><i class="fas fa-check text-primary text-xs"></i></div>
+                  <div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center mt-1 shrink-0"><i
+                      class="fas fa-check text-primary text-xs"></i></div>
                   <div>
                     <div class="font-semibold mb-1">Expertise Multilingue</div>
-                    <div class="text-muted text-sm">Nos équipes maîtrisent Français, Anglais et Wolof pour une communication fluide.</div>
+                    <div class="text-muted text-sm">Nos équipes maîtrisent Français, Anglais et Wolof pour une
+                      communication fluide.</div>
                   </div>
                 </div>
                 <div class="flex items-start gap-4">
-                  <div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center mt-1 shrink-0"><i class="fas fa-check text-primary text-xs"></i></div>
+                  <div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center mt-1 shrink-0"><i
+                      class="fas fa-check text-primary text-xs"></i></div>
                   <div>
                     <div class="font-semibold mb-1">Solutions Sur Mesure</div>
-                    <div class="text-muted text-sm">Chaque algorithme est optimisé pour répondre précisément aux besoins de vos clients.</div>
+                    <div class="text-muted text-sm">Chaque algorithme est optimisé pour répondre précisément aux besoins
+                      de vos clients.</div>
                   </div>
                 </div>
                 <div class="flex items-start gap-4">
-                  <div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center mt-1 shrink-0"><i class="fas fa-check text-primary text-xs"></i></div>
+                  <div class="w-6 h-6 rounded-full bg-primary/20 flex items-center justify-center mt-1 shrink-0"><i
+                      class="fas fa-check text-primary text-xs"></i></div>
                   <div>
                     <div class="font-semibold mb-1">Présence Internationale</div>
-                    <div class="text-muted text-sm">Un réseau de grands comptes au Sénégal et à l'international en constante expansion.</div>
+                    <div class="text-muted text-sm">Un réseau de grands comptes au Sénégal et à l'international en
+                      constante expansion.</div>
                   </div>
                 </div>
               </div>
@@ -296,16 +359,23 @@
                 <div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-2xl"></div>
                 <div class="font-mono text-sm space-y-3">
                   <div class="text-muted"># Pipeline IA EMIASN</div>
-                  <div><span class="text-blue-400">import</span> <span class="text-primary">tensorflow</span> <span class="text-blue-400">as</span> tf</div>
-                  <div><span class="text-blue-400">import</span> <span class="text-primary">pandas</span> <span class="text-blue-400">as</span> pd</div>
-                  <div><span class="text-blue-400">import</span> <span class="text-primary">numpy</span> <span class="text-blue-400">as</span> np</div>
+                  <div><span class="text-blue-400">import</span> <span class="text-primary">tensorflow</span> <span
+                      class="text-blue-400">as</span> tf</div>
+                  <div><span class="text-blue-400">import</span> <span class="text-primary">pandas</span> <span
+                      class="text-blue-400">as</span> pd</div>
+                  <div><span class="text-blue-400">import</span> <span class="text-primary">numpy</span> <span
+                      class="text-blue-400">as</span> np</div>
                   <div class="text-muted mt-2"># Modèle Deep Learning</div>
                   <div><span class="text-yellow-400">model</span> = tf.keras.Sequential([</div>
-                  <div class="pl-4">tf.keras.layers.<span class="text-green-400">Dense</span>(<span class="text-orange-400">128</span>, activation=<span class="text-secondary">'relu'</span>),</div>
-                  <div class="pl-4">tf.keras.layers.<span class="text-green-400">Dropout</span>(<span class="text-orange-400">0.2</span>),</div>
-                  <div class="pl-4">tf.keras.layers.<span class="text-green-400">Dense</span>(<span class="text-orange-400">1</span>, activation=<span class="text-secondary">'sigmoid'</span>)</div>
+                  <div class="pl-4">tf.keras.layers.<span class="text-green-400">Dense</span>(<span
+                      class="text-orange-400">128</span>, activation=<span class="text-secondary">'relu'</span>),</div>
+                  <div class="pl-4">tf.keras.layers.<span class="text-green-400">Dropout</span>(<span
+                      class="text-orange-400">0.2</span>),</div>
+                  <div class="pl-4">tf.keras.layers.<span class="text-green-400">Dense</span>(<span
+                      class="text-orange-400">1</span>, activation=<span class="text-secondary">'sigmoid'</span>)</div>
                   <div>])</div>
-                  <div class="mt-2 text-primary"><span class="text-muted"># Précision:</span> <span class="text-green-400">97.3%</span> ✓</div>
+                  <div class="mt-2 text-primary"><span class="text-muted"># Précision:</span> <span
+                      class="text-green-400">97.3%</span> ✓</div>
                 </div>
               </div>
             </div>
@@ -317,16 +387,20 @@
       <div class="max-w-7xl mx-auto px-6 py-24">
         <p class="text-center text-muted text-sm font-mono mb-10">// Ils nous font confiance</p>
         <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-          <div class="p-6 rounded-xl border border-border bg-card/50 flex items-center justify-center text-muted hover:text-white hover:border-primary/30 transition-all">
+          <div
+            class="p-6 rounded-xl border border-border bg-card/50 flex items-center justify-center text-muted hover:text-white hover:border-primary/30 transition-all">
             <span class="font-syne font-bold text-lg">Sonatel</span>
           </div>
-          <div class="p-6 rounded-xl border border-border bg-card/50 flex items-center justify-center text-muted hover:text-white hover:border-primary/30 transition-all">
+          <div
+            class="p-6 rounded-xl border border-border bg-card/50 flex items-center justify-center text-muted hover:text-white hover:border-primary/30 transition-all">
             <span class="font-syne font-bold text-lg">CBAO Group</span>
           </div>
-          <div class="p-6 rounded-xl border border-border bg-card/50 flex items-center justify-center text-muted hover:text-white hover:border-primary/30 transition-all">
+          <div
+            class="p-6 rounded-xl border border-border bg-card/50 flex items-center justify-center text-muted hover:text-white hover:border-primary/30 transition-all">
             <span class="font-syne font-bold text-lg">Air Sénégal</span>
           </div>
-          <div class="p-6 rounded-xl border border-border bg-card/50 flex items-center justify-center text-muted hover:text-white hover:border-primary/30 transition-all">
+          <div
+            class="p-6 rounded-xl border border-border bg-card/50 flex items-center justify-center text-muted hover:text-white hover:border-primary/30 transition-all">
             <span class="font-syne font-bold text-lg">Ecobank</span>
           </div>
         </div>
@@ -334,12 +408,15 @@
 
       <!-- CTA BANNER -->
       <div class="max-w-7xl mx-auto px-6 pb-24">
-        <div class="relative rounded-3xl overflow-hidden border border-primary/20 bg-gradient-to-r from-primary/10 via-blue-500/10 to-primary/5 p-12 text-center">
+        <div
+          class="relative rounded-3xl overflow-hidden border border-primary/20 bg-gradient-to-r from-primary/10 via-blue-500/10 to-primary/5 p-12 text-center">
           <div class="absolute inset-0 grid-bg opacity-10"></div>
           <div class="relative z-10">
             <h2 class="font-syne text-3xl md:text-4xl font-black mb-4">Prêt à transformer vos données ?</h2>
-            <p class="text-muted mb-8 max-w-xl mx-auto">Rejoignez les entreprises leaders qui font confiance à EMIASN pour leurs projets d'intelligence artificielle.</p>
-            <button onclick="showPage('contact')" class="px-10 py-4 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all hover:scale-105 hover:shadow-[0_0_40px_rgba(0,229,255,0.3)]">
+            <p class="text-muted mb-8 max-w-xl mx-auto">Rejoignez les entreprises leaders qui font confiance à EMIASN
+              pour leurs projets d'intelligence artificielle.</p>
+            <button onclick="showPage('contact')"
+              class="px-10 py-4 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all hover:scale-105 hover:shadow-[0_0_40px_rgba(0,229,255,0.3)]">
               Démarrer un Projet <i class="fas fa-rocket ml-2"></i>
             </button>
           </div>
@@ -354,8 +431,9 @@
         <!-- Header -->
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// À Propos de Nous</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Notre Histoire,<br/>Notre Mission</h1>
-          <p class="text-muted text-lg max-w-2xl leading-relaxed">Fondée à Dakar, EMIASN est née d'une vision claire : faire de l'Afrique de l'Ouest un acteur majeur de l'intelligence artificielle mondiale.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Notre Histoire,<br />Notre Mission</h1>
+          <p class="text-muted text-lg max-w-2xl leading-relaxed">Fondée à Dakar, EMIASN est née d'une vision claire :
+            faire de l'Afrique de l'Ouest un acteur majeur de l'intelligence artificielle mondiale.</p>
         </div>
 
         <!-- Mission / Vision / Values -->
@@ -365,21 +443,27 @@
               <i class="fas fa-bullseye text-primary text-xl"></i>
             </div>
             <h3 class="font-syne font-bold text-xl mb-3">Notre Mission</h3>
-            <p class="text-muted text-sm leading-relaxed">Développer et déployer des solutions IA innovantes qui transforment les opérations des grandes entreprises au Sénégal et à l'international, en alliant performance technique et impact économique réel.</p>
+            <p class="text-muted text-sm leading-relaxed">Développer et déployer des solutions IA innovantes qui
+              transforment les opérations des grandes entreprises au Sénégal et à l'international, en alliant
+              performance technique et impact économique réel.</p>
           </div>
           <div class="p-8 rounded-2xl border border-border bg-card">
             <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center mb-5">
               <i class="fas fa-telescope text-blue-400 text-xl"></i>
             </div>
             <h3 class="font-syne font-bold text-xl mb-3">Notre Vision</h3>
-            <p class="text-muted text-sm leading-relaxed">Devenir le leader panafricain de l'IA d'ici 2030, en exportant notre expertise vers les marchés européens et asiatiques, tout en contribuant au développement numérique du continent africain.</p>
+            <p class="text-muted text-sm leading-relaxed">Devenir le leader panafricain de l'IA d'ici 2030, en exportant
+              notre expertise vers les marchés européens et asiatiques, tout en contribuant au développement numérique
+              du continent africain.</p>
           </div>
           <div class="p-8 rounded-2xl border border-border bg-card">
             <div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center mb-5">
               <i class="fas fa-gem text-secondary text-xl"></i>
             </div>
             <h3 class="font-syne font-bold text-xl mb-3">Nos Valeurs</h3>
-            <p class="text-muted text-sm leading-relaxed">Excellence technique, éthique de l'IA, innovation continue, collaboration inclusive et engagement envers nos clients — ces principes guident chacune de nos décisions.</p>
+            <p class="text-muted text-sm leading-relaxed">Excellence technique, éthique de l'IA, innovation continue,
+              collaboration inclusive et engagement envers nos clients — ces principes guident chacune de nos décisions.
+            </p>
           </div>
         </div>
 
@@ -391,31 +475,36 @@
               <div class="absolute -left-[2.85rem] w-5 h-5 rounded-full bg-primary border-4 border-dark"></div>
               <div class="text-primary font-mono text-sm mb-1">2019</div>
               <h3 class="font-syne font-bold text-xl mb-2">Fondation d'EMIASN</h3>
-              <p class="text-muted text-sm max-w-lg">Création de l'entreprise à Dakar par une équipe de data scientists et d'ingénieurs IA formés en Europe et aux États-Unis.</p>
+              <p class="text-muted text-sm max-w-lg">Création de l'entreprise à Dakar par une équipe de data scientists
+                et d'ingénieurs IA formés en Europe et aux États-Unis.</p>
             </div>
             <div class="relative">
               <div class="absolute -left-[2.85rem] w-5 h-5 rounded-full bg-primary border-4 border-dark"></div>
               <div class="text-primary font-mono text-sm mb-1">2020</div>
               <h3 class="font-syne font-bold text-xl mb-2">Premiers Grands Comptes</h3>
-              <p class="text-muted text-sm max-w-lg">Signature des premiers contrats avec des entreprises du secteur bancaire et télécommunications au Sénégal.</p>
+              <p class="text-muted text-sm max-w-lg">Signature des premiers contrats avec des entreprises du secteur
+                bancaire et télécommunications au Sénégal.</p>
             </div>
             <div class="relative">
               <div class="absolute -left-[2.85rem] w-5 h-5 rounded-full bg-primary border-4 border-dark"></div>
               <div class="text-primary font-mono text-sm mb-1">2021</div>
               <h3 class="font-syne font-bold text-xl mb-2">Expansion Régionale</h3>
-              <p class="text-muted text-sm max-w-lg">Ouverture de bureaux à Abidjan et Bamako. Extension de l'équipe à 20 experts IA.</p>
+              <p class="text-muted text-sm max-w-lg">Ouverture de bureaux à Abidjan et Bamako. Extension de l'équipe à
+                20 experts IA.</p>
             </div>
             <div class="relative">
               <div class="absolute -left-[2.85rem] w-5 h-5 rounded-full bg-primary border-4 border-dark"></div>
               <div class="text-primary font-mono text-sm mb-1">2023</div>
               <h3 class="font-syne font-bold text-xl mb-2">Reconnaissance Internationale</h3>
-              <p class="text-muted text-sm max-w-lg">Prix de l'Innovation Numérique Africaine. Partenariats avec des universités européennes pour la R&D.</p>
+              <p class="text-muted text-sm max-w-lg">Prix de l'Innovation Numérique Africaine. Partenariats avec des
+                universités européennes pour la R&D.</p>
             </div>
             <div class="relative">
               <div class="absolute -left-[2.85rem] w-5 h-5 rounded-full bg-secondary border-4 border-dark"></div>
               <div class="text-secondary font-mono text-sm mb-1">2024 – Aujourd'hui</div>
               <h3 class="font-syne font-bold text-xl mb-2">Leader IA Africain</h3>
-              <p class="text-muted text-sm max-w-lg">30+ experts, 50+ projets livrés, présence dans 5 pays. En route vers l'expansion européenne.</p>
+              <p class="text-muted text-sm max-w-lg">30+ experts, 50+ projets livrés, présence dans 5 pays. En route
+                vers l'expansion européenne.</p>
             </div>
           </div>
         </div>
@@ -425,25 +514,35 @@
           <h2 class="font-syne text-3xl font-black mb-8">Notre Culture d'Innovation</h2>
           <div class="grid md:grid-cols-2 gap-8">
             <div>
-              <p class="text-muted leading-relaxed mb-4">Chez EMIASN, nous croyons que la diversité est notre plus grande force. Nos équipes multiculturelles apportent des perspectives uniques pour résoudre les défis les plus complexes de l'IA.</p>
-              <p class="text-muted leading-relaxed">Nous investissons continuellement dans la formation de nos collaborateurs, organisant des hackathons internes, des formations certifiantes et des partenariats avec les meilleures universités africaines et mondiales.</p>
+              <p class="text-muted leading-relaxed mb-4">Chez EMIASN, nous croyons que la diversité est notre plus
+                grande force. Nos équipes multiculturelles apportent des perspectives uniques pour résoudre les défis
+                les plus complexes de l'IA.</p>
+              <p class="text-muted leading-relaxed">Nous investissons continuellement dans la formation de nos
+                collaborateurs, organisant des hackathons internes, des formations certifiantes et des partenariats avec
+                les meilleures universités africaines et mondiales.</p>
             </div>
             <div class="space-y-4">
               <div class="flex items-center gap-4">
                 <div class="text-3xl font-syne font-black text-primary">95%</div>
                 <div class="text-sm text-muted">Taux de satisfaction client</div>
               </div>
-              <div class="w-full bg-border rounded-full h-1.5"><div class="bg-primary h-1.5 rounded-full" style="width:95%"></div></div>
+              <div class="w-full bg-border rounded-full h-1.5">
+                <div class="bg-primary h-1.5 rounded-full" style="width:95%"></div>
+              </div>
               <div class="flex items-center gap-4">
                 <div class="text-3xl font-syne font-black text-primary">88%</div>
                 <div class="text-sm text-muted">Taux de rétention des talents</div>
               </div>
-              <div class="w-full bg-border rounded-full h-1.5"><div class="bg-primary h-1.5 rounded-full" style="width:88%"></div></div>
+              <div class="w-full bg-border rounded-full h-1.5">
+                <div class="bg-primary h-1.5 rounded-full" style="width:88%"></div>
+              </div>
               <div class="flex items-center gap-4">
                 <div class="text-3xl font-syne font-black text-primary">100%</div>
                 <div class="text-sm text-muted">Projets livrés dans les délais</div>
               </div>
-              <div class="w-full bg-border rounded-full h-1.5"><div class="bg-primary h-1.5 rounded-full" style="width:100%"></div></div>
+              <div class="w-full bg-border rounded-full h-1.5">
+                <div class="bg-primary h-1.5 rounded-full" style="width:100%"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -456,15 +555,18 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Nos Services</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Expertise IA<br/>Complète</h1>
-          <p class="text-muted text-lg max-w-2xl">Du data ingéniering à la mise en production, nous couvrons l'intégralité du cycle de vie de vos projets IA.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Expertise IA<br />Complète</h1>
+          <p class="text-muted text-lg max-w-2xl">Du data ingéniering à la mise en production, nous couvrons
+            l'intégralité du cycle de vie de vos projets IA.</p>
         </div>
 
         <div class="grid md:grid-cols-2 gap-6 mb-12">
           <!-- Service 1 -->
-          <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
+          <div
+            class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
             <div class="flex items-start gap-5 mb-6">
-              <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+              <div
+                class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
                 <i class="fas fa-brain text-primary text-2xl"></i>
               </div>
               <div>
@@ -472,16 +574,20 @@
                 <p class="text-primary text-sm font-mono">Prédiction · Classification · Clustering</p>
               </div>
             </div>
-            <p class="text-muted text-sm leading-relaxed mb-4">Développement d'algorithmes supervisés et non-supervisés avec Scikit-Learn, optimisés pour vos données métiers. Régression, SVM, Random Forest, Gradient Boosting…</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">Développement d'algorithmes supervisés et non-supervisés
+              avec Scikit-Learn, optimisés pour vos données métiers. Régression, SVM, Random Forest, Gradient Boosting…
+            </p>
             <div class="flex flex-wrap gap-2">
-              <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">Scikit-Learn</span>
+              <span
+                class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">Scikit-Learn</span>
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">XGBoost</span>
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">LightGBM</span>
             </div>
           </div>
 
           <!-- Service 2 -->
-          <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
+          <div
+            class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
             <div class="flex items-start gap-5 mb-6">
               <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
                 <i class="fas fa-network-wired text-primary text-2xl"></i>
@@ -491,7 +597,9 @@
                 <p class="text-primary text-sm font-mono">CNN · RNN · Transformers</p>
               </div>
             </div>
-            <p class="text-muted text-sm leading-relaxed mb-4">Architectures de réseaux de neurones profonds avec TensorFlow et Keras pour des tâches avancées : reconnaissance d'images, génération de texte, séries temporelles.</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">Architectures de réseaux de neurones profonds avec
+              TensorFlow et Keras pour des tâches avancées : reconnaissance d'images, génération de texte, séries
+              temporelles.</p>
             <div class="flex flex-wrap gap-2">
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">TensorFlow</span>
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">Keras</span>
@@ -500,7 +608,8 @@
           </div>
 
           <!-- Service 3 -->
-          <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
+          <div
+            class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
             <div class="flex items-start gap-5 mb-6">
               <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
                 <i class="fas fa-chart-pie text-primary text-2xl"></i>
@@ -510,7 +619,8 @@
                 <p class="text-primary text-sm font-mono">EDA · Visualisation · Insights</p>
               </div>
             </div>
-            <p class="text-muted text-sm leading-relaxed mb-4">Exploration et analyse de vos données avec NumPy, Pandas. Visualisation interactive avec Matplotlib et Seaborn pour des rapports décisionnels impactants.</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">Exploration et analyse de vos données avec NumPy, Pandas.
+              Visualisation interactive avec Matplotlib et Seaborn pour des rapports décisionnels impactants.</p>
             <div class="flex flex-wrap gap-2">
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">NumPy</span>
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">Pandas</span>
@@ -519,7 +629,8 @@
           </div>
 
           <!-- Service 4 -->
-          <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
+          <div
+            class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
             <div class="flex items-start gap-5 mb-6">
               <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
                 <i class="fas fa-eye text-primary text-2xl"></i>
@@ -529,7 +640,9 @@
                 <p class="text-primary text-sm font-mono">Détection · Reconnaissance · Segmentation</p>
               </div>
             </div>
-            <p class="text-muted text-sm leading-relaxed mb-4">Solutions de vision par ordinateur pour la sécurité, le contrôle qualité industriel et la surveillance. Détection d'objets en temps réel, reconnaissance faciale éthique.</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">Solutions de vision par ordinateur pour la sécurité, le
+              contrôle qualité industriel et la surveillance. Détection d'objets en temps réel, reconnaissance faciale
+              éthique.</p>
             <div class="flex flex-wrap gap-2">
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">OpenCV</span>
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">YOLO</span>
@@ -538,7 +651,8 @@
           </div>
 
           <!-- Service 5 -->
-          <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
+          <div
+            class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
             <div class="flex items-start gap-5 mb-6">
               <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
                 <i class="fas fa-comments text-primary text-2xl"></i>
@@ -548,7 +662,9 @@
                 <p class="text-primary text-sm font-mono">Analyse · Génération · Chatbots</p>
               </div>
             </div>
-            <p class="text-muted text-sm leading-relaxed mb-4">Traitement automatique du langage naturel : analyse de sentiment, extraction d'entités, chatbots intelligents et traduction automatique en français, anglais et wolof.</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">Traitement automatique du langage naturel : analyse de
+              sentiment, extraction d'entités, chatbots intelligents et traduction automatique en français, anglais et
+              wolof.</p>
             <div class="flex flex-wrap gap-2">
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">spaCy</span>
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">HuggingFace</span>
@@ -557,7 +673,8 @@
           </div>
 
           <!-- Service 6 -->
-          <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
+          <div
+            class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/40 transition-all duration-300">
             <div class="flex items-start gap-5 mb-6">
               <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center shrink-0">
                 <i class="fas fa-server text-primary text-2xl"></i>
@@ -567,7 +684,8 @@
                 <p class="text-primary text-sm font-mono">Pipeline · Production · Monitoring</p>
               </div>
             </div>
-            <p class="text-muted text-sm leading-relaxed mb-4">Mise en production de vos modèles IA avec des pipelines CI/CD, monitoring des performances, gestion du drift et scalabilité dans le cloud ou on-premise.</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">Mise en production de vos modèles IA avec des pipelines
+              CI/CD, monitoring des performances, gestion du drift et scalabilité dans le cloud ou on-premise.</p>
             <div class="flex flex-wrap gap-2">
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">Docker</span>
               <span class="px-3 py-1 rounded-full bg-white/5 text-muted text-xs border border-border">MLflow</span>
@@ -581,7 +699,8 @@
           <h2 class="font-syne text-3xl font-black mb-10">Notre Processus</h2>
           <div class="grid md:grid-cols-5 gap-4">
             <div class="text-center">
-              <div class="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mx-auto mb-3">
+              <div
+                class="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mx-auto mb-3">
                 <span class="text-primary font-mono font-bold">01</span>
               </div>
               <h4 class="font-semibold text-sm mb-1">Découverte</h4>
@@ -589,7 +708,8 @@
             </div>
             <div class="hidden md:flex items-center justify-center text-border text-2xl mt-4">→</div>
             <div class="text-center">
-              <div class="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mx-auto mb-3">
+              <div
+                class="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mx-auto mb-3">
                 <span class="text-primary font-mono font-bold">02</span>
               </div>
               <h4 class="font-semibold text-sm mb-1">Conception</h4>
@@ -597,7 +717,8 @@
             </div>
             <div class="hidden md:flex items-center justify-center text-border text-2xl mt-4">→</div>
             <div class="text-center">
-              <div class="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mx-auto mb-3">
+              <div
+                class="w-12 h-12 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center mx-auto mb-3">
                 <span class="text-primary font-mono font-bold">03</span>
               </div>
               <h4 class="font-semibold text-sm mb-1">Développement</h4>
@@ -613,17 +734,28 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Nos Solutions</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Solutions IA<br/>Sectorielles</h1>
-          <p class="text-muted text-lg max-w-2xl">Des solutions clé-en-main conçues pour répondre aux défis spécifiques de chaque secteur d'activité.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Solutions IA<br />Sectorielles</h1>
+          <p class="text-muted text-lg max-w-2xl">Des solutions clé-en-main conçues pour répondre aux défis spécifiques
+            de chaque secteur d'activité.</p>
         </div>
 
         <!-- Sector Tabs -->
         <div class="flex flex-wrap gap-2 mb-12" id="sector-tabs">
-          <button class="sector-tab active px-5 py-2.5 rounded-xl text-sm font-medium border border-primary bg-primary/10 text-primary" data-sector="finance">Finance & Banque</button>
-          <button class="sector-tab px-5 py-2.5 rounded-xl text-sm font-medium border border-border text-muted hover:text-white hover:border-white/20 transition-colors" data-sector="telecom">Télécommunications</button>
-          <button class="sector-tab px-5 py-2.5 rounded-xl text-sm font-medium border border-border text-muted hover:text-white hover:border-white/20 transition-colors" data-sector="sante">Santé</button>
-          <button class="sector-tab px-5 py-2.5 rounded-xl text-sm font-medium border border-border text-muted hover:text-white hover:border-white/20 transition-colors" data-sector="agri">Agriculture</button>
-          <button class="sector-tab px-5 py-2.5 rounded-xl text-sm font-medium border border-border text-muted hover:text-white hover:border-white/20 transition-colors" data-sector="retail">Commerce</button>
+          <button
+            class="sector-tab active px-5 py-2.5 rounded-xl text-sm font-medium border border-primary bg-primary/10 text-primary"
+            data-sector="finance">Finance & Banque</button>
+          <button
+            class="sector-tab px-5 py-2.5 rounded-xl text-sm font-medium border border-border text-muted hover:text-white hover:border-white/20 transition-colors"
+            data-sector="telecom">Télécommunications</button>
+          <button
+            class="sector-tab px-5 py-2.5 rounded-xl text-sm font-medium border border-border text-muted hover:text-white hover:border-white/20 transition-colors"
+            data-sector="sante">Santé</button>
+          <button
+            class="sector-tab px-5 py-2.5 rounded-xl text-sm font-medium border border-border text-muted hover:text-white hover:border-white/20 transition-colors"
+            data-sector="agri">Agriculture</button>
+          <button
+            class="sector-tab px-5 py-2.5 rounded-xl text-sm font-medium border border-border text-muted hover:text-white hover:border-white/20 transition-colors"
+            data-sector="retail">Commerce</button>
         </div>
 
         <div id="sector-content">
@@ -632,17 +764,20 @@
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-shield-alt text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Détection de Fraude</h3>
-                <p class="text-muted text-sm leading-relaxed">Modèles ML en temps réel pour identifier les transactions frauduleuses avec 99.2% de précision, réduisant les pertes financières de 70%.</p>
+                <p class="text-muted text-sm leading-relaxed">Modèles ML en temps réel pour identifier les transactions
+                  frauduleuses avec 99.2% de précision, réduisant les pertes financières de 70%.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-chart-line text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Scoring de Crédit IA</h3>
-                <p class="text-muted text-sm leading-relaxed">Évaluation automatisée du risque crédit intégrant des données alternatives pour inclure davantage de clients non bancarisés.</p>
+                <p class="text-muted text-sm leading-relaxed">Évaluation automatisée du risque crédit intégrant des
+                  données alternatives pour inclure davantage de clients non bancarisés.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-robot text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Assistant Financier IA</h3>
-                <p class="text-muted text-sm leading-relaxed">Chatbot NLP multilingue (FR/EN/Wolof) pour conseiller les clients bancaires 24h/24 et automatiser les demandes courantes.</p>
+                <p class="text-muted text-sm leading-relaxed">Chatbot NLP multilingue (FR/EN/Wolof) pour conseiller les
+                  clients bancaires 24h/24 et automatiser les demandes courantes.</p>
               </div>
             </div>
           </div>
@@ -652,17 +787,20 @@
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-signal text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Prédiction de Churn</h3>
-                <p class="text-muted text-sm leading-relaxed">Identification proactive des clients à risque de désabonnement pour des actions de rétention ciblées et efficaces.</p>
+                <p class="text-muted text-sm leading-relaxed">Identification proactive des clients à risque de
+                  désabonnement pour des actions de rétention ciblées et efficaces.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-wifi text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Optimisation Réseau</h3>
-                <p class="text-muted text-sm leading-relaxed">Algorithmes d'optimisation pour la gestion dynamique de la bande passante et la prédiction de pannes réseau.</p>
+                <p class="text-muted text-sm leading-relaxed">Algorithmes d'optimisation pour la gestion dynamique de la
+                  bande passante et la prédiction de pannes réseau.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-user-cog text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Personnalisation d'Offres</h3>
-                <p class="text-muted text-sm leading-relaxed">Systèmes de recommandation pour proposer des offres personnalisées en temps réel selon les comportements d'usage.</p>
+                <p class="text-muted text-sm leading-relaxed">Systèmes de recommandation pour proposer des offres
+                  personnalisées en temps réel selon les comportements d'usage.</p>
               </div>
             </div>
           </div>
@@ -672,17 +810,20 @@
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-microscope text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Diagnostic Assisté</h3>
-                <p class="text-muted text-sm leading-relaxed">Modèles de vision par ordinateur pour l'analyse d'imagerie médicale et l'aide au diagnostic des maladies tropicales.</p>
+                <p class="text-muted text-sm leading-relaxed">Modèles de vision par ordinateur pour l'analyse d'imagerie
+                  médicale et l'aide au diagnostic des maladies tropicales.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-heartbeat text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Prédiction Épidémique</h3>
-                <p class="text-muted text-sm leading-relaxed">Modèles prédictifs pour anticiper la propagation des épidémies et optimiser les ressources de santé publique.</p>
+                <p class="text-muted text-sm leading-relaxed">Modèles prédictifs pour anticiper la propagation des
+                  épidémies et optimiser les ressources de santé publique.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-pills text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Gestion des Stocks</h3>
-                <p class="text-muted text-sm leading-relaxed">Optimisation IA de la chaîne d'approvisionnement pharmaceutique pour éviter les ruptures de médicaments essentiels.</p>
+                <p class="text-muted text-sm leading-relaxed">Optimisation IA de la chaîne d'approvisionnement
+                  pharmaceutique pour éviter les ruptures de médicaments essentiels.</p>
               </div>
             </div>
           </div>
@@ -692,17 +833,20 @@
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-seedling text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Agriculture de Précision</h3>
-                <p class="text-muted text-sm leading-relaxed">Analyse satellite et ML pour optimiser l'irrigation, la fertilisation et prédire les rendements agricoles.</p>
+                <p class="text-muted text-sm leading-relaxed">Analyse satellite et ML pour optimiser l'irrigation, la
+                  fertilisation et prédire les rendements agricoles.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-bug text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Détection de Maladies</h3>
-                <p class="text-muted text-sm leading-relaxed">Vision par ordinateur pour détecter précocement les maladies des cultures via analyse d'images de drones.</p>
+                <p class="text-muted text-sm leading-relaxed">Vision par ordinateur pour détecter précocement les
+                  maladies des cultures via analyse d'images de drones.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-cloud-sun-rain text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Prédiction Météo IA</h3>
-                <p class="text-muted text-sm leading-relaxed">Modèles spécialisés pour les prévisions météorologiques locales adaptées au contexte sahélien.</p>
+                <p class="text-muted text-sm leading-relaxed">Modèles spécialisés pour les prévisions météorologiques
+                  locales adaptées au contexte sahélien.</p>
               </div>
             </div>
           </div>
@@ -712,17 +856,20 @@
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-shopping-cart text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Recommandation Produits</h3>
-                <p class="text-muted text-sm leading-relaxed">Moteurs de recommandation personnalisés qui augmentent le panier moyen et la fidélisation client.</p>
+                <p class="text-muted text-sm leading-relaxed">Moteurs de recommandation personnalisés qui augmentent le
+                  panier moyen et la fidélisation client.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-boxes text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Gestion des Stocks</h3>
-                <p class="text-muted text-sm leading-relaxed">Prédiction de la demande et optimisation automatique des niveaux de stock pour réduire les coûts logistiques.</p>
+                <p class="text-muted text-sm leading-relaxed">Prédiction de la demande et optimisation automatique des
+                  niveaux de stock pour réduire les coûts logistiques.</p>
               </div>
               <div class="p-6 rounded-2xl border border-border bg-card">
                 <i class="fas fa-tags text-primary text-2xl mb-4"></i>
                 <h3 class="font-syne font-bold text-lg mb-2">Pricing Dynamique</h3>
-                <p class="text-muted text-sm leading-relaxed">Algorithmes de tarification dynamique pour maximiser la marge tout en restant compétitif sur le marché.</p>
+                <p class="text-muted text-sm leading-relaxed">Algorithmes de tarification dynamique pour maximiser la
+                  marge tout en restant compétitif sur le marché.</p>
               </div>
             </div>
           </div>
@@ -735,18 +882,22 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Notre Équipe</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Les Esprits<br/>Derrière EMIASN</h1>
-          <p class="text-muted text-lg max-w-2xl">Une équipe de 30+ experts passionnés, formés dans les meilleures institutions mondiales et dédiés à l'excellence en IA.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Les Esprits<br />Derrière EMIASN</h1>
+          <p class="text-muted text-lg max-w-2xl">Une équipe de 30+ experts passionnés, formés dans les meilleures
+            institutions mondiales et dédiés à l'excellence en IA.</p>
         </div>
 
         <!-- Leadership -->
         <h2 class="font-syne text-2xl font-bold mb-8 text-muted">Direction Générale</h2>
         <div class="grid md:grid-cols-3 gap-6 mb-16">
           <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/30 transition-all">
-            <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-primary/30 to-blue-500/30 flex items-center justify-center text-3xl font-syne font-black text-primary mb-5">AM</div>
+            <div
+              class="w-20 h-20 rounded-2xl bg-gradient-to-br from-primary/30 to-blue-500/30 flex items-center justify-center text-3xl font-syne font-black text-primary mb-5">
+              AM</div>
             <h3 class="font-syne font-bold text-xl">Amadou Mbaye</h3>
             <p class="text-primary text-sm font-mono mb-3">CEO & Co-Fondateur</p>
-            <p class="text-muted text-sm leading-relaxed mb-4">PhD IA – MIT. 15 ans d'expérience en Machine Learning. Ex-Google Brain, Microsoft Research. Visionnaire du développement de l'IA africaine.</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">PhD IA – MIT. 15 ans d'expérience en Machine Learning.
+              Ex-Google Brain, Microsoft Research. Visionnaire du développement de l'IA africaine.</p>
             <div class="flex gap-3">
               <a href="#" class="text-muted hover:text-primary transition-colors"><i class="fab fa-linkedin"></i></a>
               <a href="#" class="text-muted hover:text-primary transition-colors"><i class="fab fa-twitter"></i></a>
@@ -755,10 +906,13 @@
           </div>
 
           <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/30 transition-all">
-            <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-secondary/30 to-orange-500/30 flex items-center justify-center text-3xl font-syne font-black text-secondary mb-5">FD</div>
+            <div
+              class="w-20 h-20 rounded-2xl bg-gradient-to-br from-secondary/30 to-orange-500/30 flex items-center justify-center text-3xl font-syne font-black text-secondary mb-5">
+              FD</div>
             <h3 class="font-syne font-bold text-xl">Fatoumata Diallo</h3>
             <p class="text-primary text-sm font-mono mb-3">CTO & Co-Fondatrice</p>
-            <p class="text-muted text-sm leading-relaxed mb-4">Ingénieure en Data Science – École Polytechnique Paris. Spécialiste Deep Learning et architectures de réseaux de neurones. 12 ans d'expérience.</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">Ingénieure en Data Science – École Polytechnique Paris.
+              Spécialiste Deep Learning et architectures de réseaux de neurones. 12 ans d'expérience.</p>
             <div class="flex gap-3">
               <a href="#" class="text-muted hover:text-primary transition-colors"><i class="fab fa-linkedin"></i></a>
               <a href="#" class="text-muted hover:text-primary transition-colors"><i class="fab fa-twitter"></i></a>
@@ -767,10 +921,13 @@
           </div>
 
           <div class="group p-8 rounded-2xl border border-border bg-card hover:border-primary/30 transition-all">
-            <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-500/30 to-pink-500/30 flex items-center justify-center text-3xl font-syne font-black text-purple-400 mb-5">OS</div>
+            <div
+              class="w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-500/30 to-pink-500/30 flex items-center justify-center text-3xl font-syne font-black text-purple-400 mb-5">
+              OS</div>
             <h3 class="font-syne font-bold text-xl">Ousmane Seck</h3>
             <p class="text-primary text-sm font-mono mb-3">COO & Directeur Commercial</p>
-            <p class="text-muted text-sm leading-relaxed mb-4">MBA – HEC Paris. Expert en développement commercial et partenariats stratégiques. Réseau étendu de Grands Comptes en Afrique de l'Ouest.</p>
+            <p class="text-muted text-sm leading-relaxed mb-4">MBA – HEC Paris. Expert en développement commercial et
+              partenariats stratégiques. Réseau étendu de Grands Comptes en Afrique de l'Ouest.</p>
             <div class="flex gap-3">
               <a href="#" class="text-muted hover:text-primary transition-colors"><i class="fab fa-linkedin"></i></a>
               <a href="#" class="text-muted hover:text-primary transition-colors"><i class="fab fa-twitter"></i></a>
@@ -782,49 +939,65 @@
         <h2 class="font-syne text-2xl font-bold mb-8 text-muted">Nos Experts IA</h2>
         <div class="grid md:grid-cols-4 gap-5 mb-16">
           <div class="p-6 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
-            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500/20 to-cyan-500/20 flex items-center justify-center text-xl font-syne font-black text-blue-400 mx-auto mb-3">MN</div>
+            <div
+              class="w-14 h-14 rounded-xl bg-gradient-to-br from-blue-500/20 to-cyan-500/20 flex items-center justify-center text-xl font-syne font-black text-blue-400 mx-auto mb-3">
+              MN</div>
             <h4 class="font-semibold mb-1">Mariame Ndiaye</h4>
             <p class="text-primary text-xs font-mono mb-2">Data Scientist Lead</p>
             <p class="text-muted text-xs">NLP · Python · TensorFlow</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
-            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-500/20 flex items-center justify-center text-xl font-syne font-black text-green-400 mx-auto mb-3">IB</div>
+            <div
+              class="w-14 h-14 rounded-xl bg-gradient-to-br from-green-500/20 to-emerald-500/20 flex items-center justify-center text-xl font-syne font-black text-green-400 mx-auto mb-3">
+              IB</div>
             <h4 class="font-semibold mb-1">Ibrahima Ba</h4>
             <p class="text-primary text-xs font-mono mb-2">ML Engineer Senior</p>
             <p class="text-muted text-xs">Scikit-Learn · MLOps · AWS</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
-            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-orange-500/20 to-red-500/20 flex items-center justify-center text-xl font-syne font-black text-orange-400 mx-auto mb-3">AC</div>
+            <div
+              class="w-14 h-14 rounded-xl bg-gradient-to-br from-orange-500/20 to-red-500/20 flex items-center justify-center text-xl font-syne font-black text-orange-400 mx-auto mb-3">
+              AC</div>
             <h4 class="font-semibold mb-1">Aissatou Camara</h4>
             <p class="text-primary text-xs font-mono mb-2">Deep Learning Researcher</p>
             <p class="text-muted text-xs">Keras · Computer Vision · CNN</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
-            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-violet-500/20 to-purple-500/20 flex items-center justify-center text-xl font-syne font-black text-violet-400 mx-auto mb-3">MD</div>
+            <div
+              class="w-14 h-14 rounded-xl bg-gradient-to-br from-violet-500/20 to-purple-500/20 flex items-center justify-center text-xl font-syne font-black text-violet-400 mx-auto mb-3">
+              MD</div>
             <h4 class="font-semibold mb-1">Moustapha Diop</h4>
             <p class="text-primary text-xs font-mono mb-2">Data Engineer</p>
             <p class="text-muted text-xs">Spark · Hadoop · ETL Pipelines</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
-            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-pink-500/20 to-rose-500/20 flex items-center justify-center text-xl font-syne font-black text-pink-400 mx-auto mb-3">KT</div>
+            <div
+              class="w-14 h-14 rounded-xl bg-gradient-to-br from-pink-500/20 to-rose-500/20 flex items-center justify-center text-xl font-syne font-black text-pink-400 mx-auto mb-3">
+              KT</div>
             <h4 class="font-semibold mb-1">Khady Touré</h4>
             <p class="text-primary text-xs font-mono mb-2">BI & Visualisation</p>
             <p class="text-muted text-xs">Tableau · Power BI · Seaborn</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
-            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-teal-500/20 to-cyan-500/20 flex items-center justify-center text-xl font-syne font-black text-teal-400 mx-auto mb-3">SF</div>
+            <div
+              class="w-14 h-14 rounded-xl bg-gradient-to-br from-teal-500/20 to-cyan-500/20 flex items-center justify-center text-xl font-syne font-black text-teal-400 mx-auto mb-3">
+              SF</div>
             <h4 class="font-semibold mb-1">Seydou Fall</h4>
             <p class="text-primary text-xs font-mono mb-2">NLP Specialist</p>
             <p class="text-muted text-xs">BERT · GPT · Transformers</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
-            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-yellow-500/20 to-amber-500/20 flex items-center justify-center text-xl font-syne font-black text-yellow-400 mx-auto mb-3">RW</div>
+            <div
+              class="w-14 h-14 rounded-xl bg-gradient-to-br from-yellow-500/20 to-amber-500/20 flex items-center justify-center text-xl font-syne font-black text-yellow-400 mx-auto mb-3">
+              RW</div>
             <h4 class="font-semibold mb-1">Rokhaya Wane</h4>
             <p class="text-primary text-xs font-mono mb-2">MLOps Engineer</p>
             <p class="text-muted text-xs">Docker · Kubernetes · CI/CD</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
-            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-indigo-500/20 to-blue-500/20 flex items-center justify-center text-xl font-syne font-black text-indigo-400 mx-auto mb-3">LC</div>
+            <div
+              class="w-14 h-14 rounded-xl bg-gradient-to-br from-indigo-500/20 to-blue-500/20 flex items-center justify-center text-xl font-syne font-black text-indigo-400 mx-auto mb-3">
+              LC</div>
             <h4 class="font-semibold mb-1">Lamine Cissé</h4>
             <p class="text-primary text-xs font-mono mb-2">Research Scientist</p>
             <p class="text-muted text-xs">RL · GANs · Research Papers</p>
@@ -834,8 +1007,10 @@
         <!-- Join Team CTA -->
         <div class="rounded-2xl border border-primary/20 bg-primary/5 p-10 text-center">
           <h2 class="font-syne text-3xl font-black mb-4">Rejoignez notre équipe</h2>
-          <p class="text-muted mb-6">Nous recherchons des talents passionnés par l'IA pour contribuer à notre mission.</p>
-          <button onclick="showPage('careers')" class="px-8 py-3 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all">
+          <p class="text-muted mb-6">Nous recherchons des talents passionnés par l'IA pour contribuer à notre mission.
+          </p>
+          <button onclick="showPage('careers')"
+            class="px-8 py-3 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all">
             Voir les Opportunités <i class="fas fa-arrow-right ml-2"></i>
           </button>
         </div>
@@ -847,21 +1022,27 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Nos Réalisations</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Projets &<br/>Cas d'Usage</h1>
-          <p class="text-muted text-lg max-w-2xl">Découvrez comment nos solutions IA ont transformé les opérations de nos clients.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Projets &<br />Cas d'Usage</h1>
+          <p class="text-muted text-lg max-w-2xl">Découvrez comment nos solutions IA ont transformé les opérations de
+            nos clients.</p>
         </div>
 
         <div class="grid md:grid-cols-2 gap-8">
           <!-- Project 1 -->
-          <div class="rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all">
-            <div class="h-48 bg-gradient-to-br from-primary/20 to-blue-500/20 flex items-center justify-center relative">
+          <div
+            class="rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all">
+            <div
+              class="h-48 bg-gradient-to-br from-primary/20 to-blue-500/20 flex items-center justify-center relative">
               <i class="fas fa-university text-5xl text-primary/50"></i>
-              <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs font-mono border border-green-500/30">Terminé</div>
+              <div
+                class="absolute top-4 right-4 px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs font-mono border border-green-500/30">
+                Terminé</div>
             </div>
             <div class="p-6">
               <p class="text-primary text-xs font-mono mb-2">Finance · CBAO Group</p>
               <h3 class="font-syne font-bold text-xl mb-3">Système de Détection de Fraude</h3>
-              <p class="text-muted text-sm leading-relaxed mb-4">Développement d'un modèle ML temps réel analysant 50 000+ transactions/jour. Réduction des fraudes de 73% en 6 mois de déploiement.</p>
+              <p class="text-muted text-sm leading-relaxed mb-4">Développement d'un modèle ML temps réel analysant 50
+                000+ transactions/jour. Réduction des fraudes de 73% en 6 mois de déploiement.</p>
               <div class="flex items-center gap-4 text-sm">
                 <span class="flex items-center gap-1 text-muted"><i class="fas fa-clock text-xs"></i> 4 mois</span>
                 <span class="flex items-center gap-1 text-muted"><i class="fas fa-users text-xs"></i> 5 experts</span>
@@ -871,15 +1052,20 @@
           </div>
 
           <!-- Project 2 -->
-          <div class="rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all">
-            <div class="h-48 bg-gradient-to-br from-secondary/20 to-orange-500/20 flex items-center justify-center relative">
+          <div
+            class="rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all">
+            <div
+              class="h-48 bg-gradient-to-br from-secondary/20 to-orange-500/20 flex items-center justify-center relative">
               <i class="fas fa-satellite-dish text-5xl text-secondary/50"></i>
-              <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs font-mono border border-green-500/30">Terminé</div>
+              <div
+                class="absolute top-4 right-4 px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs font-mono border border-green-500/30">
+                Terminé</div>
             </div>
             <div class="p-6">
               <p class="text-primary text-xs font-mono mb-2">Télécoms · Sonatel</p>
               <h3 class="font-syne font-bold text-xl mb-3">Prédiction de Churn Client</h3>
-              <p class="text-muted text-sm leading-relaxed mb-4">Modèle de classification identifiant 92% des clients à risque 30 jours avant leur départ. Économies de 2M€/an sur les coûts de rétention.</p>
+              <p class="text-muted text-sm leading-relaxed mb-4">Modèle de classification identifiant 92% des clients à
+                risque 30 jours avant leur départ. Économies de 2M€/an sur les coûts de rétention.</p>
               <div class="flex items-center gap-4 text-sm">
                 <span class="flex items-center gap-1 text-muted"><i class="fas fa-clock text-xs"></i> 6 mois</span>
                 <span class="flex items-center gap-1 text-muted"><i class="fas fa-users text-xs"></i> 7 experts</span>
@@ -889,15 +1075,20 @@
           </div>
 
           <!-- Project 3 -->
-          <div class="rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all">
-            <div class="h-48 bg-gradient-to-br from-purple-500/20 to-violet-500/20 flex items-center justify-center relative">
+          <div
+            class="rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all">
+            <div
+              class="h-48 bg-gradient-to-br from-purple-500/20 to-violet-500/20 flex items-center justify-center relative">
               <i class="fas fa-seedling text-5xl text-purple-400/50"></i>
-              <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-blue-500/20 text-blue-400 text-xs font-mono border border-blue-500/30">En cours</div>
+              <div
+                class="absolute top-4 right-4 px-3 py-1 rounded-full bg-blue-500/20 text-blue-400 text-xs font-mono border border-blue-500/30">
+                En cours</div>
             </div>
             <div class="p-6">
               <p class="text-primary text-xs font-mono mb-2">Agriculture · Ministère DAPSA</p>
               <h3 class="font-syne font-bold text-xl mb-3">Prévision des Rendements Agricoles</h3>
-              <p class="text-muted text-sm leading-relaxed mb-4">Modèles prédictifs combinant données satellitaires, météo et historiques pour optimiser la planification agricole au Sénégal.</p>
+              <p class="text-muted text-sm leading-relaxed mb-4">Modèles prédictifs combinant données satellitaires,
+                météo et historiques pour optimiser la planification agricole au Sénégal.</p>
               <div class="flex items-center gap-4 text-sm">
                 <span class="flex items-center gap-1 text-muted"><i class="fas fa-clock text-xs"></i> 12 mois</span>
                 <span class="flex items-center gap-1 text-muted"><i class="fas fa-users text-xs"></i> 8 experts</span>
@@ -907,15 +1098,20 @@
           </div>
 
           <!-- Project 4 -->
-          <div class="rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all">
-            <div class="h-48 bg-gradient-to-br from-teal-500/20 to-cyan-500/20 flex items-center justify-center relative">
+          <div
+            class="rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all">
+            <div
+              class="h-48 bg-gradient-to-br from-teal-500/20 to-cyan-500/20 flex items-center justify-center relative">
               <i class="fas fa-heartbeat text-5xl text-teal-400/50"></i>
-              <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs font-mono border border-green-500/30">Terminé</div>
+              <div
+                class="absolute top-4 right-4 px-3 py-1 rounded-full bg-green-500/20 text-green-400 text-xs font-mono border border-green-500/30">
+                Terminé</div>
             </div>
             <div class="p-6">
               <p class="text-primary text-xs font-mono mb-2">Santé · Hôpital Principal Dakar</p>
               <h3 class="font-syne font-bold text-xl mb-3">Diagnostic Imagerie Médicale</h3>
-              <p class="text-muted text-sm leading-relaxed mb-4">Système de Deep Learning analysant les radiographies pulmonaires pour détecter tuberculose et pneumonie avec 94% d'exactitude.</p>
+              <p class="text-muted text-sm leading-relaxed mb-4">Système de Deep Learning analysant les radiographies
+                pulmonaires pour détecter tuberculose et pneumonie avec 94% d'exactitude.</p>
               <div class="flex items-center gap-4 text-sm">
                 <span class="flex items-center gap-1 text-muted"><i class="fas fa-clock text-xs"></i> 8 mois</span>
                 <span class="flex items-center gap-1 text-muted"><i class="fas fa-users text-xs"></i> 6 experts</span>
@@ -952,8 +1148,9 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Carrières</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Façonnez<br/>l'IA de Demain</h1>
-          <p class="text-muted text-lg max-w-2xl">Rejoignez une équipe de passionnés qui construisent l'avenir de l'IA en Afrique. Des opportunités exceptionnelles vous attendent.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Façonnez<br />l'IA de Demain</h1>
+          <p class="text-muted text-lg max-w-2xl">Rejoignez une équipe de passionnés qui construisent l'avenir de l'IA
+            en Afrique. Des opportunités exceptionnelles vous attendent.</p>
         </div>
 
         <!-- Why Join -->
@@ -989,24 +1186,30 @@
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div>
                 <div class="flex items-center gap-3 mb-2">
-                  <span class="px-2.5 py-1 rounded-full bg-secondary/20 text-secondary text-xs font-mono border border-secondary/30">🔥 Stage Rémunéré</span>
+                  <span
+                    class="px-2.5 py-1 rounded-full bg-secondary/20 text-secondary text-xs font-mono border border-secondary/30">🔥
+                    Stage Rémunéré</span>
                   <span class="text-muted text-xs font-mono">5 postes ouverts</span>
                 </div>
                 <h3 class="font-syne font-bold text-xl mb-1">Stagiaire Data Science</h3>
-                <p class="text-muted text-sm">Python · NumPy · Pandas · Matplotlib · Scikit-Learn · Keras · TensorFlow</p>
+                <p class="text-muted text-sm">Python · NumPy · Pandas · Matplotlib · Scikit-Learn · Keras · TensorFlow
+                </p>
               </div>
               <div class="flex flex-col items-start md:items-end gap-2">
                 <div class="flex items-center gap-3 text-sm text-muted">
                   <span><i class="fas fa-map-marker-alt text-primary mr-1"></i>Dakar, Sénégal</span>
                   <span><i class="fas fa-calendar text-primary mr-1"></i>6 mois</span>
                 </div>
-                <button onclick="showPage('apply')" class="px-5 py-2 bg-primary text-dark text-sm font-bold rounded-lg hover:bg-cyan-300 transition-all">
+                <button onclick="showPage('apply')"
+                  class="px-5 py-2 bg-primary text-dark text-sm font-bold rounded-lg hover:bg-cyan-300 transition-all">
                   Postuler <i class="fas fa-arrow-right ml-1"></i>
                 </button>
               </div>
             </div>
             <div class="mt-4 pt-4 border-t border-primary/20">
-              <p class="text-sm text-muted leading-relaxed"><strong class="text-white">Mission :</strong> Contribuer au développement d'algorithmes ML/DL, gérer les bibliothèques Python (NumPy, Pandas, Matplotlib), optimiser les modèles et proposer des solutions innovantes pour nos clients Grands Comptes.</p>
+              <p class="text-sm text-muted leading-relaxed"><strong class="text-white">Mission :</strong> Contribuer au
+                développement d'algorithmes ML/DL, gérer les bibliothèques Python (NumPy, Pandas, Matplotlib), optimiser
+                les modèles et proposer des solutions innovantes pour nos clients Grands Comptes.</p>
               <div class="mt-3 flex flex-wrap gap-2">
                 <span class="text-xs text-muted">✓ Bac+4/+5 requis</span>
                 <span class="text-muted">·</span>
@@ -1021,7 +1224,8 @@
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div>
                 <div class="flex items-center gap-3 mb-2">
-                  <span class="px-2.5 py-1 rounded-full bg-blue-500/20 text-blue-400 text-xs font-mono border border-blue-500/30">CDI</span>
+                  <span
+                    class="px-2.5 py-1 rounded-full bg-blue-500/20 text-blue-400 text-xs font-mono border border-blue-500/30">CDI</span>
                 </div>
                 <h3 class="font-syne font-bold text-xl mb-1">Senior ML Engineer</h3>
                 <p class="text-muted text-sm">Python · PyTorch · MLOps · Docker · Kubernetes</p>
@@ -1030,7 +1234,8 @@
                 <div class="flex items-center gap-3 text-sm text-muted">
                   <span><i class="fas fa-map-marker-alt text-primary mr-1"></i>Dakar / Remote</span>
                 </div>
-                <button onclick="showPage('apply')" class="px-5 py-2 border border-border text-sm font-semibold rounded-lg hover:border-primary/50 hover:text-primary transition-all">
+                <button onclick="showPage('apply')"
+                  class="px-5 py-2 border border-border text-sm font-semibold rounded-lg hover:border-primary/50 hover:text-primary transition-all">
                   Postuler
                 </button>
               </div>
@@ -1041,7 +1246,8 @@
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div>
                 <div class="flex items-center gap-3 mb-2">
-                  <span class="px-2.5 py-1 rounded-full bg-blue-500/20 text-blue-400 text-xs font-mono border border-blue-500/30">CDI</span>
+                  <span
+                    class="px-2.5 py-1 rounded-full bg-blue-500/20 text-blue-400 text-xs font-mono border border-blue-500/30">CDI</span>
                 </div>
                 <h3 class="font-syne font-bold text-xl mb-1">NLP Research Scientist</h3>
                 <p class="text-muted text-sm">HuggingFace · BERT · GPT · Langues africaines</p>
@@ -1050,7 +1256,8 @@
                 <div class="flex items-center gap-3 text-sm text-muted">
                   <span><i class="fas fa-map-marker-alt text-primary mr-1"></i>Dakar</span>
                 </div>
-                <button onclick="showPage('apply')" class="px-5 py-2 border border-border text-sm font-semibold rounded-lg hover:border-primary/50 hover:text-primary transition-all">
+                <button onclick="showPage('apply')"
+                  class="px-5 py-2 border border-border text-sm font-semibold rounded-lg hover:border-primary/50 hover:text-primary transition-all">
                   Postuler
                 </button>
               </div>
@@ -1061,7 +1268,8 @@
             <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
               <div>
                 <div class="flex items-center gap-3 mb-2">
-                  <span class="px-2.5 py-1 rounded-full bg-purple-500/20 text-purple-400 text-xs font-mono border border-purple-500/30">CDD</span>
+                  <span
+                    class="px-2.5 py-1 rounded-full bg-purple-500/20 text-purple-400 text-xs font-mono border border-purple-500/30">CDD</span>
                 </div>
                 <h3 class="font-syne font-bold text-xl mb-1">Data Engineer</h3>
                 <p class="text-muted text-sm">Apache Spark · Airflow · SQL · Hadoop</p>
@@ -1070,7 +1278,8 @@
                 <div class="flex items-center gap-3 text-sm text-muted">
                   <span><i class="fas fa-map-marker-alt text-primary mr-1"></i>Dakar / Abidjan</span>
                 </div>
-                <button onclick="showPage('apply')" class="px-5 py-2 border border-border text-sm font-semibold rounded-lg hover:border-primary/50 hover:text-primary transition-all">
+                <button onclick="showPage('apply')"
+                  class="px-5 py-2 border border-border text-sm font-semibold rounded-lg hover:border-primary/50 hover:text-primary transition-all">
                   Postuler
                 </button>
               </div>
@@ -1083,7 +1292,8 @@
     <!-- ===== PAGE: APPLY ===== -->
     <section id="page-apply" class="page-section hidden">
       <div class="pt-28 max-w-3xl mx-auto px-6 pb-24">
-        <button onclick="showPage('careers')" class="flex items-center gap-2 text-muted hover:text-primary transition-colors text-sm mb-8">
+        <button onclick="showPage('careers')"
+          class="flex items-center gap-2 text-muted hover:text-primary transition-colors text-sm mb-8">
           <i class="fas fa-arrow-left"></i> Retour aux offres
         </button>
         <div class="mb-10">
@@ -1096,24 +1306,33 @@
             <div class="grid md:grid-cols-2 gap-4">
               <div>
                 <label class="block text-sm font-medium mb-2">Prénom *</label>
-                <input type="text" class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="Votre prénom"/>
+                <input type="text"
+                  class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+                  placeholder="Votre prénom" />
               </div>
               <div>
                 <label class="block text-sm font-medium mb-2">Nom *</label>
-                <input type="text" class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="Votre nom"/>
+                <input type="text"
+                  class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+                  placeholder="Votre nom" />
               </div>
             </div>
             <div>
               <label class="block text-sm font-medium mb-2">Email *</label>
-              <input type="email" class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="votre@email.com"/>
+              <input type="email"
+                class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+                placeholder="votre@email.com" />
             </div>
             <div>
               <label class="block text-sm font-medium mb-2">Téléphone</label>
-              <input type="tel" class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="+221 77 000 00 00"/>
+              <input type="tel"
+                class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+                placeholder="+221 77 000 00 00" />
             </div>
             <div>
               <label class="block text-sm font-medium mb-2">Poste souhaité *</label>
-              <select class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white focus:outline-none focus:border-primary transition-colors text-sm">
+              <select
+                class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white focus:outline-none focus:border-primary transition-colors text-sm">
                 <option value="">Sélectionner un poste</option>
                 <option>Stagiaire Data Science</option>
                 <option>Senior ML Engineer</option>
@@ -1123,7 +1342,8 @@
             </div>
             <div>
               <label class="block text-sm font-medium mb-2">Niveau d'études *</label>
-              <select class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white focus:outline-none focus:border-primary transition-colors text-sm">
+              <select
+                class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white focus:outline-none focus:border-primary transition-colors text-sm">
                 <option value="">Sélectionner</option>
                 <option>Bac+4</option>
                 <option>Bac+5 (Master)</option>
@@ -1132,41 +1352,44 @@
             </div>
             <div>
               <label class="block text-sm font-medium mb-2">Lettre de motivation *</label>
-              <textarea rows="5" class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm resize-none" placeholder="Décrivez votre motivation et vos compétences clés (Python, NumPy, Pandas, etc.)..."></textarea>
+              <textarea rows="5"
+                class="w-full px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm resize-none"
+                placeholder="Décrivez votre motivation et vos compétences clés (Python, NumPy, Pandas, etc.)..."></textarea>
             </div>
             <div>
               <label class="block text-sm font-medium mb-2">Compétences techniques *</label>
               <div class="grid grid-cols-3 gap-2">
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> Python
+                  <input type="checkbox" class="accent-primary" /> Python
                 </label>
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> NumPy
+                  <input type="checkbox" class="accent-primary" /> NumPy
                 </label>
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> Pandas
+                  <input type="checkbox" class="accent-primary" /> Pandas
                 </label>
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> Matplotlib
+                  <input type="checkbox" class="accent-primary" /> Matplotlib
                 </label>
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> Scikit-Learn
+                  <input type="checkbox" class="accent-primary" /> Scikit-Learn
                 </label>
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> TensorFlow
+                  <input type="checkbox" class="accent-primary" /> TensorFlow
                 </label>
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> Keras
+                  <input type="checkbox" class="accent-primary" /> Keras
                 </label>
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> Seaborn
+                  <input type="checkbox" class="accent-primary" /> Seaborn
                 </label>
                 <label class="flex items-center gap-2 text-sm text-muted cursor-pointer">
-                  <input type="checkbox" class="accent-primary"/> PyTorch
+                  <input type="checkbox" class="accent-primary" /> PyTorch
                 </label>
               </div>
             </div>
-            <button onclick="submitApplication()" class="w-full py-4 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all text-sm">
+            <button onclick="submitApplication()"
+              class="w-full py-4 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all text-sm">
               Soumettre ma Candidature <i class="fas fa-paper-plane ml-2"></i>
             </button>
           </div>
@@ -1179,14 +1402,17 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Blog & Ressources</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Actualités &<br/>Insights IA</h1>
-          <p class="text-muted text-lg max-w-2xl">Restez à la pointe de l'intelligence artificielle avec nos articles, analyses et tutoriels.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Actualités &<br />Insights IA</h1>
+          <p class="text-muted text-lg max-w-2xl">Restez à la pointe de l'intelligence artificielle avec nos articles,
+            analyses et tutoriels.</p>
         </div>
 
         <!-- Featured -->
         <div class="grid md:grid-cols-3 gap-6">
-          <div class="md:col-span-2 rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all cursor-pointer">
-            <div class="h-56 bg-gradient-to-br from-primary/20 via-blue-500/20 to-purple-500/20 flex items-center justify-center">
+          <div
+            class="md:col-span-2 rounded-2xl border border-border bg-card overflow-hidden group hover:border-primary/30 transition-all cursor-pointer">
+            <div
+              class="h-56 bg-gradient-to-br from-primary/20 via-blue-500/20 to-purple-500/20 flex items-center justify-center">
               <i class="fas fa-robot text-6xl text-primary/30"></i>
             </div>
             <div class="p-8">
@@ -1194,54 +1420,74 @@
                 <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary text-xs font-mono">À la Une</span>
                 <span class="text-muted text-xs">15 Jan 2025</span>
               </div>
-              <h3 class="font-syne font-bold text-2xl mb-3 group-hover:text-primary transition-colors">L'IA Générative au Service de l'Agriculture Africaine : Défis et Opportunités</h3>
-              <p class="text-muted text-sm leading-relaxed mb-4">Comment les grands modèles de langage et les modèles de vision peuvent révolutionner l'agriculture sahélienne face aux défis climatiques. Une analyse approfondie par notre équipe R&D.</p>
+              <h3 class="font-syne font-bold text-2xl mb-3 group-hover:text-primary transition-colors">L'IA Générative
+                au Service de l'Agriculture Africaine : Défis et Opportunités</h3>
+              <p class="text-muted text-sm leading-relaxed mb-4">Comment les grands modèles de langage et les modèles de
+                vision peuvent révolutionner l'agriculture sahélienne face aux défis climatiques. Une analyse
+                approfondie par notre équipe R&D.</p>
               <div class="flex items-center gap-3">
-                <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">AM</div>
+                <div
+                  class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-xs font-bold text-primary">
+                  AM</div>
                 <span class="text-sm text-muted">Amadou Mbaye · 12 min de lecture</span>
               </div>
             </div>
           </div>
 
           <div class="flex flex-col gap-4">
-            <div class="flex-1 rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
+            <div
+              class="flex-1 rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
               <span class="text-muted text-xs font-mono">10 Jan 2025</span>
-              <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">TensorFlow vs PyTorch : Guide Complet 2025</h4>
-              <p class="text-muted text-sm leading-relaxed">Comparaison détaillée pour choisir le meilleur framework selon votre projet.</p>
+              <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">TensorFlow vs
+                PyTorch : Guide Complet 2025</h4>
+              <p class="text-muted text-sm leading-relaxed">Comparaison détaillée pour choisir le meilleur framework
+                selon votre projet.</p>
             </div>
-            <div class="flex-1 rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
+            <div
+              class="flex-1 rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
               <span class="text-muted text-xs font-mono">5 Jan 2025</span>
-              <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">Construire un Chatbot NLP en Wolof avec Python</h4>
-              <p class="text-muted text-sm leading-relaxed">Tutoriel pas-à-pas pour créer un assistant virtuel en langue locale.</p>
+              <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">Construire un
+                Chatbot NLP en Wolof avec Python</h4>
+              <p class="text-muted text-sm leading-relaxed">Tutoriel pas-à-pas pour créer un assistant virtuel en langue
+                locale.</p>
             </div>
           </div>
         </div>
 
         <div class="grid md:grid-cols-3 gap-6 mt-6">
-          <div class="rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
+          <div
+            class="rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
             <span class="text-muted text-xs font-mono">28 Déc 2024</span>
-            <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">MLOps : Déployer vos Modèles en Production avec Docker</h4>
-            <p class="text-muted text-sm leading-relaxed mb-4">Guide pratique pour containeriser et déployer vos modèles ML de façon robuste et scalable.</p>
+            <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">MLOps :
+              Déployer vos Modèles en Production avec Docker</h4>
+            <p class="text-muted text-sm leading-relaxed mb-4">Guide pratique pour containeriser et déployer vos modèles
+              ML de façon robuste et scalable.</p>
             <div class="flex items-center gap-2">
               <span class="px-2 py-1 bg-white/5 rounded-md text-muted text-xs">MLOps</span>
               <span class="px-2 py-1 bg-white/5 rounded-md text-muted text-xs">Docker</span>
             </div>
           </div>
 
-          <div class="rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
+          <div
+            class="rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
             <span class="text-muted text-xs font-mono">20 Déc 2024</span>
-            <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">Détection de Fraude Bancaire avec Scikit-Learn : Cas Pratique</h4>
-            <p class="text-muted text-sm leading-relaxed mb-4">Implémentation complète d'un système de détection de fraude à partir de données réelles.</p>
+            <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">Détection de
+              Fraude Bancaire avec Scikit-Learn : Cas Pratique</h4>
+            <p class="text-muted text-sm leading-relaxed mb-4">Implémentation complète d'un système de détection de
+              fraude à partir de données réelles.</p>
             <div class="flex items-center gap-2">
               <span class="px-2 py-1 bg-white/5 rounded-md text-muted text-xs">Scikit-Learn</span>
               <span class="px-2 py-1 bg-white/5 rounded-md text-muted text-xs">Finance</span>
             </div>
           </div>
 
-          <div class="rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
+          <div
+            class="rounded-2xl border border-border bg-card p-6 hover:border-primary/30 transition-all cursor-pointer group">
             <span class="text-muted text-xs font-mono">15 Déc 2024</span>
-            <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">L'IA Éthique en Afrique : Enjeux et Bonnes Pratiques</h4>
-            <p class="text-muted text-sm leading-relaxed mb-4">Comment garantir l'équité et la transparence des algorithmes IA dans un contexte africain.</p>
+            <h4 class="font-syne font-bold text-lg mt-2 mb-2 group-hover:text-primary transition-colors">L'IA Éthique en
+              Afrique : Enjeux et Bonnes Pratiques</h4>
+            <p class="text-muted text-sm leading-relaxed mb-4">Comment garantir l'équité et la transparence des
+              algorithmes IA dans un contexte africain.</p>
             <div class="flex items-center gap-2">
               <span class="px-2 py-1 bg-white/5 rounded-md text-muted text-xs">IA Éthique</span>
               <span class="px-2 py-1 bg-white/5 rounded-md text-muted text-xs">Afrique</span>
@@ -1252,10 +1498,14 @@
         <!-- Newsletter -->
         <div class="mt-16 p-10 rounded-2xl border border-border bg-card text-center">
           <h2 class="font-syne text-3xl font-black mb-3">Newsletter IA</h2>
-          <p class="text-muted mb-6">Recevez nos derniers articles et insights chaque semaine directement dans votre boîte mail.</p>
+          <p class="text-muted mb-6">Recevez nos derniers articles et insights chaque semaine directement dans votre
+            boîte mail.</p>
           <div class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
-            <input type="email" class="flex-1 px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="votre@email.com"/>
-            <button class="px-6 py-3 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all text-sm whitespace-nowrap">S'abonner</button>
+            <input type="email"
+              class="flex-1 px-4 py-3 rounded-xl border border-border bg-dark/50 text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+              placeholder="votre@email.com" />
+            <button
+              class="px-6 py-3 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all text-sm whitespace-nowrap">S'abonner</button>
           </div>
         </div>
       </div>
@@ -1266,8 +1516,9 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Contact</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Travaillons<br/>Ensemble</h1>
-          <p class="text-muted text-lg max-w-2xl">Une question, un projet, un partenariat ? Notre équipe est disponible pour vous accompagner.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Travaillons<br />Ensemble</h1>
+          <p class="text-muted text-lg max-w-2xl">Une question, un projet, un partenariat ? Notre équipe est disponible
+            pour vous accompagner.</p>
         </div>
 
         <div class="grid md:grid-cols-2 gap-12">
@@ -1277,24 +1528,33 @@
               <div class="grid grid-cols-2 gap-4">
                 <div>
                   <label class="block text-sm font-medium mb-2">Prénom</label>
-                  <input type="text" class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="Votre prénom"/>
+                  <input type="text"
+                    class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+                    placeholder="Votre prénom" />
                 </div>
                 <div>
                   <label class="block text-sm font-medium mb-2">Nom</label>
-                  <input type="text" class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="Votre nom"/>
+                  <input type="text"
+                    class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+                    placeholder="Votre nom" />
                 </div>
               </div>
               <div>
                 <label class="block text-sm font-medium mb-2">Email professionnel</label>
-                <input type="email" class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="vous@entreprise.com"/>
+                <input type="email"
+                  class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+                  placeholder="vous@entreprise.com" />
               </div>
               <div>
                 <label class="block text-sm font-medium mb-2">Entreprise</label>
-                <input type="text" class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm" placeholder="Nom de votre entreprise"/>
+                <input type="text"
+                  class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm"
+                  placeholder="Nom de votre entreprise" />
               </div>
               <div>
                 <label class="block text-sm font-medium mb-2">Sujet</label>
-                <select class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white focus:outline-none focus:border-primary transition-colors text-sm">
+                <select
+                  class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white focus:outline-none focus:border-primary transition-colors text-sm">
                   <option>Projet IA</option>
                   <option>Partenariat</option>
                   <option>Recrutement</option>
@@ -1304,9 +1564,12 @@
               </div>
               <div>
                 <label class="block text-sm font-medium mb-2">Message</label>
-                <textarea rows="5" class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm resize-none" placeholder="Décrivez votre projet ou votre demande..."></textarea>
+                <textarea rows="5"
+                  class="w-full px-4 py-3 rounded-xl border border-border bg-card text-white placeholder-muted focus:outline-none focus:border-primary transition-colors text-sm resize-none"
+                  placeholder="Décrivez votre projet ou votre demande..."></textarea>
               </div>
-              <button onclick="submitContact()" class="w-full py-4 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all">
+              <button onclick="submitContact()"
+                class="w-full py-4 bg-primary text-dark font-bold rounded-xl hover:bg-cyan-300 transition-all">
                 Envoyer le Message <i class="fas fa-paper-plane ml-2"></i>
               </button>
             </div>
@@ -1321,7 +1584,7 @@
                 </div>
                 <div>
                   <h4 class="font-semibold mb-1">Siège Social</h4>
-                  <p class="text-muted text-sm">Plateau, Avenue Léopold Sédar Senghor<br/>Dakar, Sénégal</p>
+                  <p class="text-muted text-sm">Plateau, Avenue Léopold Sédar Senghor<br />Dakar, Sénégal</p>
                 </div>
               </div>
             </div>
@@ -1392,8 +1655,9 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Partenaires</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Nos Partenaires<br/>Stratégiques</h1>
-          <p class="text-muted text-lg max-w-2xl">Un réseau d'alliances solides pour vous offrir les meilleures solutions IA disponibles.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Nos Partenaires<br />Stratégiques</h1>
+          <p class="text-muted text-lg max-w-2xl">Un réseau d'alliances solides pour vous offrir les meilleures
+            solutions IA disponibles.</p>
         </div>
         <div class="grid md:grid-cols-3 gap-6">
           <div class="p-8 rounded-2xl border border-border bg-card text-center hover:border-primary/30 transition-all">
@@ -1423,8 +1687,9 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Recherche & Développement</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Innovation &<br/>R&D</h1>
-          <p class="text-muted text-lg max-w-2xl">Notre laboratoire de recherche repousse les frontières de l'IA appliquée au contexte africain.</p>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Innovation &<br />R&D</h1>
+          <p class="text-muted text-lg max-w-2xl">Notre laboratoire de recherche repousse les frontières de l'IA
+            appliquée au contexte africain.</p>
         </div>
         <div class="grid md:grid-cols-2 gap-8">
           <div class="p-8 rounded-2xl border border-border bg-card">
@@ -1434,21 +1699,24 @@
                 <div class="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0"></div>
                 <div>
                   <h4 class="font-semibold mb-1">IA pour les Langues Africaines</h4>
-                  <p class="text-muted text-sm">Modèles NLP adaptés au Wolof, Bambara, Dioula et autres langues locales.</p>
+                  <p class="text-muted text-sm">Modèles NLP adaptés au Wolof, Bambara, Dioula et autres langues locales.
+                  </p>
                 </div>
               </div>
               <div class="flex gap-4">
                 <div class="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0"></div>
                 <div>
                   <h4 class="font-semibold mb-1">IA Frugale pour Mobiles</h4>
-                  <p class="text-muted text-sm">Optimisation de modèles ML pour appareils à faible consommation en zones rurales.</p>
+                  <p class="text-muted text-sm">Optimisation de modèles ML pour appareils à faible consommation en zones
+                    rurales.</p>
                 </div>
               </div>
               <div class="flex gap-4">
                 <div class="w-1.5 h-1.5 rounded-full bg-primary mt-2 shrink-0"></div>
                 <div>
                   <h4 class="font-semibold mb-1">Prévision Climatique Sahélienne</h4>
-                  <p class="text-muted text-sm">Modèles spécialisés pour les conditions météorologiques de l'Afrique subsaharienne.</p>
+                  <p class="text-muted text-sm">Modèles spécialisés pour les conditions météorologiques de l'Afrique
+                    subsaharienne.</p>
                 </div>
               </div>
             </div>
@@ -1461,11 +1729,13 @@
                 <p class="text-muted text-xs">Mbaye et al., 2024 · NeurIPS Africa Workshop</p>
               </div>
               <div class="p-4 rounded-xl bg-dark/50 border border-border">
-                <h4 class="font-semibold text-sm mb-1">Lightweight CNN for Crop Disease Detection in Sub-Saharan Africa</h4>
+                <h4 class="font-semibold text-sm mb-1">Lightweight CNN for Crop Disease Detection in Sub-Saharan Africa
+                </h4>
                 <p class="text-muted text-xs">Diallo et al., 2024 · ICLR 2024</p>
               </div>
               <div class="p-4 rounded-xl bg-dark/50 border border-border">
-                <h4 class="font-semibold text-sm mb-1">Fraud Detection in African Mobile Money: A Deep Learning Approach</h4>
+                <h4 class="font-semibold text-sm mb-1">Fraud Detection in African Mobile Money: A Deep Learning Approach
+                </h4>
                 <p class="text-muted text-xs">Ndiaye et al., 2023 · IEEE AIKE</p>
               </div>
             </div>
@@ -1489,7 +1759,9 @@
               <i class="fas fa-plus text-primary transition-transform duration-300"></i>
             </button>
             <div class="faq-answer hidden px-6 pb-6">
-              <p class="text-muted text-sm leading-relaxed">Nous travaillons principalement avec des Grands Comptes dans des secteurs variés : banques, télécoms, santé, agriculture, commerce de détail et administrations publiques. Nos clients sont basés au Sénégal et à l'international (Côte d'Ivoire, Mali, France).</p>
+              <p class="text-muted text-sm leading-relaxed">Nous travaillons principalement avec des Grands Comptes dans
+                des secteurs variés : banques, télécoms, santé, agriculture, commerce de détail et administrations
+                publiques. Nos clients sont basés au Sénégal et à l'international (Côte d'Ivoire, Mali, France).</p>
             </div>
           </div>
           <div class="faq-item rounded-2xl border border-border bg-card overflow-hidden">
@@ -1498,7 +1770,9 @@
               <i class="fas fa-plus text-primary transition-transform duration-300"></i>
             </button>
             <div class="faq-answer hidden px-6 pb-6">
-              <p class="text-muted text-sm leading-relaxed">La durée varie selon la complexité : un projet de proof-of-concept prend 4-8 semaines, tandis qu'un déploiement complet en production peut prendre 4 à 12 mois. Nous travaillons en sprints agiles avec des livrables intermédiaires réguliers.</p>
+              <p class="text-muted text-sm leading-relaxed">La durée varie selon la complexité : un projet de
+                proof-of-concept prend 4-8 semaines, tandis qu'un déploiement complet en production peut prendre 4 à 12
+                mois. Nous travaillons en sprints agiles avec des livrables intermédiaires réguliers.</p>
             </div>
           </div>
           <div class="faq-item rounded-2xl border border-border bg-card overflow-hidden">
@@ -1507,7 +1781,10 @@
               <i class="fas fa-plus text-primary transition-transform duration-300"></i>
             </button>
             <div class="faq-answer hidden px-6 pb-6">
-              <p class="text-muted text-sm leading-relaxed">Oui ! Nous proposons des formations personnalisées en Python, Machine Learning, Deep Learning et Data Science adaptées aux niveaux débutant, intermédiaire et avancé. Ces formations peuvent être dispensées dans vos locaux ou dans nos centres de formation à Dakar.</p>
+              <p class="text-muted text-sm leading-relaxed">Oui ! Nous proposons des formations personnalisées en
+                Python, Machine Learning, Deep Learning et Data Science adaptées aux niveaux débutant, intermédiaire et
+                avancé. Ces formations peuvent être dispensées dans vos locaux ou dans nos centres de formation à Dakar.
+              </p>
             </div>
           </div>
           <div class="faq-item rounded-2xl border border-border bg-card overflow-hidden">
@@ -1516,7 +1793,10 @@
               <i class="fas fa-plus text-primary transition-transform duration-300"></i>
             </button>
             <div class="faq-answer hidden px-6 pb-6">
-              <p class="text-muted text-sm leading-relaxed">Absolument. Nous respectons strictement les réglementations de protection des données (RGPD, loi sénégalaise sur les données personnelles). Chaque projet est encadré par un accord de confidentialité (NDA) et vos données ne sont jamais partagées ou utilisées hors du cadre contractuel.</p>
+              <p class="text-muted text-sm leading-relaxed">Absolument. Nous respectons strictement les réglementations
+                de protection des données (RGPD, loi sénégalaise sur les données personnelles). Chaque projet est
+                encadré par un accord de confidentialité (NDA) et vos données ne sont jamais partagées ou utilisées hors
+                du cadre contractuel.</p>
             </div>
           </div>
           <div class="faq-item rounded-2xl border border-border bg-card overflow-hidden">
@@ -1525,7 +1805,9 @@
               <i class="fas fa-plus text-primary transition-transform duration-300"></i>
             </button>
             <div class="faq-answer hidden px-6 pb-6">
-              <p class="text-muted text-sm leading-relaxed">Le processus comprend : (1) soumission du dossier en ligne, (2) présélection sur CV et lettre de motivation, (3) test technique Python/ML, (4) entretien technique avec un lead data scientist, (5) entretien RH. L'ensemble du processus dure environ 2-3 semaines.</p>
+              <p class="text-muted text-sm leading-relaxed">Le processus comprend : (1) soumission du dossier en ligne,
+                (2) présélection sur CV et lettre de motivation, (3) test technique Python/ML, (4) entretien technique
+                avec un lead data scientist, (5) entretien RH. L'ensemble du processus dure environ 2-3 semaines.</p>
             </div>
           </div>
         </div>
@@ -1537,14 +1819,18 @@
       <div class="pt-28 max-w-7xl mx-auto px-6 pb-24">
         <div class="mb-16">
           <p class="text-primary font-mono text-sm mb-3">// Témoignages</p>
-          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Ce que disent<br/>nos clients</h1>
+          <h1 class="font-syne text-5xl md:text-6xl font-black mb-6">Ce que disent<br />nos clients</h1>
         </div>
         <div class="grid md:grid-cols-3 gap-6">
           <div class="p-8 rounded-2xl border border-border bg-card hover:border-primary/30 transition-all">
             <div class="flex items-center gap-1 text-yellow-400 mb-4">★★★★★</div>
-            <p class="text-muted text-sm leading-relaxed mb-6">"EMIASN a transformé notre processus de détection de fraude. En seulement 4 mois, nous avons réduit nos pertes de 73%. Une équipe exceptionnelle, réactive et très professionnelle."</p>
+            <p class="text-muted text-sm leading-relaxed mb-6">"EMIASN a transformé notre processus de détection de
+              fraude. En seulement 4 mois, nous avons réduit nos pertes de 73%. Une équipe exceptionnelle, réactive et
+              très professionnelle."</p>
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary text-sm">DK</div>
+              <div
+                class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary text-sm">
+                DK</div>
               <div>
                 <div class="font-semibold text-sm">Directeur Konte</div>
                 <div class="text-muted text-xs">DSI, CBAO Group</div>
@@ -1553,9 +1839,13 @@
           </div>
           <div class="p-8 rounded-2xl border border-border bg-card hover:border-primary/30 transition-all">
             <div class="flex items-center gap-1 text-yellow-400 mb-4">★★★★★</div>
-            <p class="text-muted text-sm leading-relaxed mb-6">"Grâce au modèle de prédiction de churn d'EMIASN, nous économisons 2M€ par an en actions de rétention ciblées. Un ROI exceptionnel et une collaboration fluide."</p>
+            <p class="text-muted text-sm leading-relaxed mb-6">"Grâce au modèle de prédiction de churn d'EMIASN, nous
+              économisons 2M€ par an en actions de rétention ciblées. Un ROI exceptionnel et une collaboration fluide."
+            </p>
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-full bg-secondary/20 flex items-center justify-center font-bold text-secondary text-sm">AF</div>
+              <div
+                class="w-10 h-10 rounded-full bg-secondary/20 flex items-center justify-center font-bold text-secondary text-sm">
+                AF</div>
               <div>
                 <div class="font-semibold text-sm">Aissatou Fall</div>
                 <div class="text-muted text-xs">VP Marketing, Sonatel</div>
@@ -1564,9 +1854,13 @@
           </div>
           <div class="p-8 rounded-2xl border border-border bg-card hover:border-primary/30 transition-all">
             <div class="flex items-center gap-1 text-yellow-400 mb-4">★★★★★</div>
-            <p class="text-muted text-sm leading-relaxed mb-6">"Le système de diagnostic par IA développé par EMIASN analyse nos radiographies en 30 secondes avec une précision de 94%. Un outil révolutionnaire pour notre service de radiologie."</p>
+            <p class="text-muted text-sm leading-relaxed mb-6">"Le système de diagnostic par IA développé par EMIASN
+              analyse nos radiographies en 30 secondes avec une précision de 94%. Un outil révolutionnaire pour notre
+              service de radiologie."</p>
             <div class="flex items-center gap-3">
-              <div class="w-10 h-10 rounded-full bg-blue-400/20 flex items-center justify-center font-bold text-blue-400 text-sm">DS</div>
+              <div
+                class="w-10 h-10 rounded-full bg-blue-400/20 flex items-center justify-center font-bold text-blue-400 text-sm">
+                DS</div>
               <div>
                 <div class="font-semibold text-sm">Dr Sow</div>
                 <div class="text-muted text-xs">Chef de Radiologie, HPD</div>
@@ -1581,23 +1875,31 @@
     <section id="page-privacy" class="page-section hidden">
       <div class="pt-28 max-w-3xl mx-auto px-6 pb-24">
         <p class="text-primary font-mono text-sm mb-3">// Politique de Confidentialité</p>
-        <h1 class="font-syne text-4xl font-black mb-8">Politique de<br/>Confidentialité</h1>
+        <h1 class="font-syne text-4xl font-black mb-8">Politique de<br />Confidentialité</h1>
         <div class="prose prose-sm text-muted space-y-6">
           <div class="p-6 rounded-2xl border border-border bg-card">
             <h3 class="font-syne font-bold text-lg text-white mb-3">1. Collecte des Données</h3>
-            <p class="leading-relaxed">EMIASN collecte uniquement les données nécessaires à la fourniture de ses services. Ces données comprennent les informations de contact, les données de navigation et les données nécessaires à l'exécution des projets contractuels.</p>
+            <p class="leading-relaxed">EMIASN collecte uniquement les données nécessaires à la fourniture de ses
+              services. Ces données comprennent les informations de contact, les données de navigation et les données
+              nécessaires à l'exécution des projets contractuels.</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card">
             <h3 class="font-syne font-bold text-lg text-white mb-3">2. Utilisation des Données</h3>
-            <p class="leading-relaxed">Vos données sont utilisées exclusivement dans le cadre de nos services. Nous ne vendons ni ne louons vos données à des tiers. Toutes les données clients sont protégées par des accords de confidentialité stricts.</p>
+            <p class="leading-relaxed">Vos données sont utilisées exclusivement dans le cadre de nos services. Nous ne
+              vendons ni ne louons vos données à des tiers. Toutes les données clients sont protégées par des accords de
+              confidentialité stricts.</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card">
             <h3 class="font-syne font-bold text-lg text-white mb-3">3. Sécurité</h3>
-            <p class="leading-relaxed">Nous appliquons les meilleures pratiques de sécurité : chiffrement des données, contrôles d'accès stricts, audits réguliers et conformité aux normes ISO 27001. Vos données sont hébergées sur des serveurs sécurisés en Afrique et en Europe.</p>
+            <p class="leading-relaxed">Nous appliquons les meilleures pratiques de sécurité : chiffrement des données,
+              contrôles d'accès stricts, audits réguliers et conformité aux normes ISO 27001. Vos données sont hébergées
+              sur des serveurs sécurisés en Afrique et en Europe.</p>
           </div>
           <div class="p-6 rounded-2xl border border-border bg-card">
             <h3 class="font-syne font-bold text-lg text-white mb-3">4. Vos Droits</h3>
-            <p class="leading-relaxed">Conformément à la loi sénégalaise sur les données personnelles et au RGPD, vous disposez d'un droit d'accès, de rectification, de suppression et de portabilité de vos données. Pour exercer ces droits, contactez : dpo@emiasn.sn</p>
+            <p class="leading-relaxed">Conformément à la loi sénégalaise sur les données personnelles et au RGPD, vous
+              disposez d'un droit d'accès, de rectification, de suppression et de portabilité de vos données. Pour
+              exercer ces droits, contactez : dpo@emiasn.sn</p>
           </div>
         </div>
       </div>
@@ -1611,38 +1913,60 @@
       <div class="grid md:grid-cols-4 gap-10 mb-12">
         <div>
           <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-blue-500 flex items-center justify-center font-syne font-bold text-dark text-lg">E</div>
+            <div
+              class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-blue-500 flex items-center justify-center font-syne font-bold text-dark text-lg">
+              E</div>
             <span class="font-syne font-bold text-xl">EMI<span class="text-primary">ASN</span></span>
           </div>
-          <p class="text-muted text-sm leading-relaxed mb-4">Entreprise Multinationale en Intelligence Artificielle du Sénégal. Pionniers de l'IA en Afrique de l'Ouest.</p>
+          <p class="text-muted text-sm leading-relaxed mb-4">Entreprise Multinationale en Intelligence Artificielle du
+            Sénégal. Pionniers de l'IA en Afrique de l'Ouest.</p>
           <div class="flex gap-3">
-            <a href="#" class="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted hover:text-primary hover:border-primary/50 transition-all text-sm"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" class="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted hover:text-primary hover:border-primary/50 transition-all text-sm"><i class="fab fa-twitter"></i></a>
-            <a href="#" class="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted hover:text-primary hover:border-primary/50 transition-all text-sm"><i class="fab fa-github"></i></a>
-            <a href="#" class="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted hover:text-primary hover:border-primary/50 transition-all text-sm"><i class="fab fa-youtube"></i></a>
+            <a href="#"
+              class="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted hover:text-primary hover:border-primary/50 transition-all text-sm"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="#"
+              class="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted hover:text-primary hover:border-primary/50 transition-all text-sm"><i
+                class="fab fa-twitter"></i></a>
+            <a href="#"
+              class="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted hover:text-primary hover:border-primary/50 transition-all text-sm"><i
+                class="fab fa-github"></i></a>
+            <a href="#"
+              class="w-9 h-9 rounded-lg border border-border flex items-center justify-center text-muted hover:text-primary hover:border-primary/50 transition-all text-sm"><i
+                class="fab fa-youtube"></i></a>
           </div>
         </div>
 
         <div>
           <h4 class="font-syne font-bold mb-4">Navigation</h4>
           <div class="space-y-2">
-            <button onclick="showPage('about')" class="block text-muted text-sm hover:text-primary transition-colors">À Propos</button>
-            <button onclick="showPage('services')" class="block text-muted text-sm hover:text-primary transition-colors">Services</button>
-            <button onclick="showPage('solutions')" class="block text-muted text-sm hover:text-primary transition-colors">Solutions</button>
-            <button onclick="showPage('projects')" class="block text-muted text-sm hover:text-primary transition-colors">Projets</button>
-            <button onclick="showPage('research')" class="block text-muted text-sm hover:text-primary transition-colors">Recherche</button>
-            <button onclick="showPage('partners')" class="block text-muted text-sm hover:text-primary transition-colors">Partenaires</button>
+            <button onclick="showPage('about')" class="block text-muted text-sm hover:text-primary transition-colors">À
+              Propos</button>
+            <button onclick="showPage('services')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Services</button>
+            <button onclick="showPage('solutions')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Solutions</button>
+            <button onclick="showPage('projects')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Projets</button>
+            <button onclick="showPage('research')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Recherche</button>
+            <button onclick="showPage('partners')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Partenaires</button>
           </div>
         </div>
 
         <div>
           <h4 class="font-syne font-bold mb-4">Ressources</h4>
           <div class="space-y-2">
-            <button onclick="showPage('blog')" class="block text-muted text-sm hover:text-primary transition-colors">Blog</button>
-            <button onclick="showPage('testimonials')" class="block text-muted text-sm hover:text-primary transition-colors">Témoignages</button>
-            <button onclick="showPage('faq')" class="block text-muted text-sm hover:text-primary transition-colors">FAQ</button>
-            <button onclick="showPage('careers')" class="block text-muted text-sm hover:text-primary transition-colors">Carrières</button>
-            <button onclick="showPage('privacy')" class="block text-muted text-sm hover:text-primary transition-colors">Confidentialité</button>
+            <button onclick="showPage('blog')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Blog</button>
+            <button onclick="showPage('testimonials')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Témoignages</button>
+            <button onclick="showPage('faq')"
+              class="block text-muted text-sm hover:text-primary transition-colors">FAQ</button>
+            <button onclick="showPage('careers')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Carrières</button>
+            <button onclick="showPage('privacy')"
+              class="block text-muted text-sm hover:text-primary transition-colors">Confidentialité</button>
           </div>
         </div>
 
@@ -1665,7 +1989,8 @@
         </div>
       </div>
 
-      <div class="pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4 text-muted text-sm">
+      <div
+        class="pt-8 border-t border-border flex flex-col md:flex-row items-center justify-between gap-4 text-muted text-sm">
         <div>© 2025 EMIASN. Tous droits réservés.</div>
         <div class="flex items-center gap-4">
           <span class="flex items-center gap-2">
@@ -1680,7 +2005,8 @@
 
   <!-- SUCCESS TOAST -->
   <div id="toast" class="fixed bottom-6 right-6 z-[9999] hidden">
-    <div class="flex items-center gap-3 px-5 py-4 rounded-xl bg-green-500/20 border border-green-500/40 backdrop-blur-xl text-white text-sm">
+    <div
+      class="flex items-center gap-3 px-5 py-4 rounded-xl bg-green-500/20 border border-green-500/40 backdrop-blur-xl text-white text-sm">
       <i class="fas fa-check-circle text-green-400"></i>
       <span id="toast-message">Message envoyé avec succès !</span>
     </div>
@@ -1688,4 +2014,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
