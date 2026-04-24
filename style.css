@@ -1,0 +1,181 @@
+/* ================================
+   EMIASN – style.css
+   ================================ */
+
+:root {
+  --primary: #00E5FF;
+  --secondary: #FF6B35;
+  --dark: #030712;
+  --card: #0D1117;
+  --border: #1C2333;
+  --muted: #8B949E;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--dark);
+  color: #fff;
+  font-family: 'Space Grotesk', sans-serif;
+  cursor: none;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dark); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+/* ── Cursor ── */
+#cursor {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--primary);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: width .2s, height .2s, background .2s;
+  mix-blend-mode: difference;
+}
+#cursor-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--primary);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+}
+body:hover #cursor { opacity: 1; }
+a:hover ~ #cursor,
+button:hover ~ #cursor { width: 36px; height: 36px; background: rgba(0,229,255,.1); }
+
+/* ── Navbar ── */
+#navbar {
+  background: transparent;
+  transition: background .3s, box-shadow .3s;
+}
+#navbar.scrolled {
+  background: rgba(3,7,18,.85);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 1px 0 var(--border);
+}
+
+/* ── Grid background ── */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(0,229,255,.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,255,.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* ── Text gradient ── */
+.text-gradient {
+  background: linear-gradient(135deg, var(--primary) 0%, #60A5FA 50%, #A78BFA 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Ticker ── */
+.ticker-wrap { overflow: hidden; white-space: nowrap; }
+.ticker {
+  display: inline-flex;
+  gap: 1.5rem;
+  animation: ticker 30s linear infinite;
+}
+.ticker:hover { animation-play-state: paused; }
+.ticker-item { display: inline; }
+.ticker-sep { display: inline; margin: 0 .5rem; }
+@keyframes ticker {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ── Animations ── */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in  { animation: fadeIn  .6s ease forwards; }
+.animate-slide-up { animation: slideUp .7s ease forwards; }
+.animate-slide-up-delay   { animation: slideUp .7s .15s ease both; }
+.animate-slide-up-delay-2 { animation: slideUp .7s .3s  ease both; }
+.animate-fade-in-late     { animation: fadeIn  1s  .5s  ease both; }
+
+/* ── Page transitions ── */
+.page-section { animation: fadeIn .35s ease; }
+.page-section.hidden { display: none !important; }
+
+/* ── Service card hover ── */
+.service-card {
+  position: relative;
+  overflow: hidden;
+}
+.service-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,229,255,.03), transparent);
+  opacity: 0;
+  transition: opacity .3s;
+}
+.service-card:hover::before { opacity: 1; }
+
+/* ── FAQ ── */
+.faq-item .faq-answer { border-top: 1px solid var(--border); }
+.faq-item button { cursor: pointer; background: none; border: none; color: #fff; width: 100%; }
+.faq-item button:hover { color: var(--primary); }
+
+/* ── Sector tabs ── */
+.sector-tab { cursor: pointer; transition: all .2s; }
+.sector-tab.active {
+  background: rgba(0,229,255,.1);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  h1 { font-size: 2.5rem !important; }
+  .font-syne.text-8xl { font-size: 3rem !important; }
+  .font-syne.text-7xl { font-size: 2.75rem !important; }
+}
+
+/* ── Particles canvas ── */
+#particles-canvas { opacity: .25; }
+
+/* ── Toast ── */
+#toast { animation: slideUp .3s ease; }
+
+/* ── Input / select dark style ── */
+select option { background: var(--card); color: #fff; }
+
+/* ── Code block glow ── */
+.glow-primary { box-shadow: 0 0 30px rgba(0,229,255,.15); }
+
+/* ── Nav link active ── */
+.nav-link.active-page { color: var(--primary); background: rgba(0,229,255,.08); }
+
+/* ── Progress bars ── */
+.progress-bar {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--border);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), #60A5FA);
+  border-radius: 2px;
+  transition: width 1.5s ease;
+}
